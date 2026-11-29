@@ -361,6 +361,19 @@ function KentaroHome() {
             </figure>
           </div>
         </section>
+        <section id="kentaro-public-feedback" className="section kentaro-public-feedback" aria-labelledby="kentaro-public-feedback-title">
+          <div className="container kentaro-public-feedback__layout">
+            <div>
+              <p className="eyebrow">PUBLIC FEEDBACK</p>
+              <h2 id="kentaro-public-feedback-title" className="kentaro-section-title">Perspectives on Kentaro.</h2>
+              <p className="kentaro-public-feedback__intro">Thoughts shared publicly about the problems Kentaro is exploring.</p>
+            </div>
+            <figure className="kentaro-public-feedback__quote">
+              <blockquote>“Dependencies between data products and AI use cases tend to get mapped too late, usually after teams have already committed budget to the wrong use case. A structured way to sequence investment upfront saves rework. Kentaro sounds useful for teams without a dedicated data strategy function.”</blockquote>
+              <figcaption><strong>Weipeng Zhuo</strong><span>Public comment on LinkedIn</span></figcaption>
+            </figure>
+          </div>
+        </section>
         <section className="kentaro-character section" aria-labelledby="kentaro-character-title">
           <div className="container kentaro-character__grid">
             <figure className="kentaro-character__image">
@@ -475,19 +488,6 @@ function KentaroHome() {
                 </li>
               ))}
             </ol>
-          </div>
-        </section>
-        <section id="kentaro-public-feedback" className="section kentaro-public-feedback" aria-labelledby="kentaro-public-feedback-title">
-          <div className="container kentaro-public-feedback__layout">
-            <div>
-              <p className="eyebrow">PUBLIC FEEDBACK</p>
-              <h2 id="kentaro-public-feedback-title" className="kentaro-section-title">Perspectives on Kentaro.</h2>
-              <p className="kentaro-public-feedback__intro">Thoughts shared publicly about the problems Kentaro is exploring.</p>
-            </div>
-            <figure className="kentaro-public-feedback__quote">
-              <blockquote>“Dependencies between data products and AI use cases tend to get mapped too late, usually after teams have already committed budget to the wrong use case. A structured way to sequence investment upfront saves rework. Kentaro sounds useful for teams without a dedicated data strategy function.”</blockquote>
-              <figcaption><strong>Weipeng Zhuo</strong><span>Public comment on LinkedIn</span></figcaption>
-            </figure>
           </div>
         </section>
         <section id="kentaro-faq" className="section faq-section kentaro-faq" aria-labelledby="kentaro-faq-title">
