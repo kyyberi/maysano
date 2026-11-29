@@ -370,7 +370,7 @@ function KentaroHome() {
             </div>
             <figure className="kentaro-public-feedback__quote">
               <blockquote>“Dependencies between data products and AI use cases tend to get mapped too late, usually after teams have already committed budget to the wrong use case. A structured way to sequence investment upfront saves rework. Kentaro sounds useful for teams without a dedicated data strategy function.”</blockquote>
-              <figcaption><strong>Weipeng Zhuo</strong><span>CEO, Nexrizen · AI Systems Architect</span><span>Public comment on LinkedIn</span></figcaption>
+              <figcaption><strong>Weipeng Zhuo</strong><span>Ex-Meta · CEO, Nexrizen · AI Systems Architect</span><span>Public comment on LinkedIn</span></figcaption>
             </figure>
           </div>
         </section>
