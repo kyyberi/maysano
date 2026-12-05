@@ -15,7 +15,8 @@
     "related": [
       "semantics",
       "openmetadata"
-    ]
+    ],
+    "annualPrice": 1499
   },
   {
     "slug": "openmetadata",
@@ -34,7 +35,8 @@
       "jira",
       "openspec",
       "semantics"
-    ]
+    ],
+    "annualPrice": 2199
   },
   {
     "slug": "jira",
@@ -52,7 +54,8 @@
     "related": [
       "openspec",
       "openmetadata"
-    ]
+    ],
+    "annualPrice": 1899
   },
   {
     "slug": "openspec",
@@ -70,7 +73,8 @@
     "related": [
       "jira",
       "github"
-    ]
+    ],
+    "annualPrice": 2499
   },
   {
     "slug": "semantics",
@@ -88,7 +92,8 @@
     "related": [
       "databricks",
       "openmetadata"
-    ]
+    ],
+    "annualPrice": 2499
   },
   {
     "slug": "aws-datazone",
@@ -106,7 +111,8 @@
     "related": [
       "openspec",
       "semantics"
-    ]
+    ],
+    "annualPrice": 1499
   },
   {
     "slug": "dawiso",
@@ -124,7 +130,8 @@
     "related": [
       "semantics",
       "openspec"
-    ]
+    ],
+    "annualPrice": 1899
   },
   {
     "slug": "github",
@@ -142,7 +149,8 @@
     "related": [
       "openspec",
       "jira"
-    ]
+    ],
+    "annualPrice": 2199
   },
   {
     "slug": "datahub",
@@ -159,6 +167,7 @@
     "related": [
       "semantics",
       "openspec"
-    ]
+    ],
+    "annualPrice": 1899
   }
 ]
