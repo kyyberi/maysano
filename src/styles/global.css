@@ -3742,3 +3742,10 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-setup__number { color: hsl(var(--primary)); font-weight: 700; font-size: .85rem; padding-top: 5px; }
 .sdk-setup__code { overflow-x: auto; background: hsl(var(--navy)); color: hsl(var(--navy-foreground)); border-radius: 8px; padding: 18px; font-size: .9rem; line-height: 1.7; }
 @media (max-width: 800px) { .sdk-setup { grid-template-columns: 1fr; gap: 30px; } }
+
+.sdk-overview__status { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: hsl(80 20% 87%); font-size: .95rem; }
+.sdk-overview__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; margin-top: 26px; }
+.sdk-overview__actions > a:not(.button) { color: hsl(var(--lime)); font-weight: 700; }
+.sdk-overview__featured .sdk-section-head p:not(.eyebrow) { max-width: 620px; margin: 16px 0 0; }
+.sdk-overview__lead { max-width: 760px; font-size: 1.1rem; }
+.sdk-overview__note { max-width: 860px; margin: 22px 0 0; font-size: .95rem; }
