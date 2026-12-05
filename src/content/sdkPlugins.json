@@ -16,7 +16,22 @@
       "semantics",
       "openmetadata"
     ],
-    "annualPrice": 1499
+    "annualPrice": 1499,
+    "journey": [
+      {
+        "title": "Select product assets",
+        "description": "Identify the product definition and Databricks resources to review."
+      },
+      {
+        "title": "Compare proposed changes",
+        "description": "Examine differences between product or contract definitions and platform metadata."
+      },
+      {
+        "title": "Decide what to apply",
+        "description": "An authorized user reviews the proposed platform changes before taking action."
+      }
+    ],
+    "foundation": "The SDK provides the open-source foundation for product definitions and handovers. Confirm the released integration capabilities and plugin boundary for your environment."
   },
   {
     "slug": "openmetadata",
@@ -36,7 +51,9 @@
       "openspec",
       "semantics"
     ],
-    "annualPrice": 2199
+    "annualPrice": 2199,
+    "journey": [],
+    "foundation": "The SDK provides the open-source foundation for product definitions and handovers. Confirm the released integration capabilities and plugin boundary for your environment."
   },
   {
     "slug": "jira",
@@ -55,7 +72,22 @@
       "openspec",
       "openmetadata"
     ],
-    "annualPrice": 1899
+    "annualPrice": 1899,
+    "journey": [
+      {
+        "title": "Start with a reviewed handover",
+        "description": "Use a reviewed product handover as the starting point for delivery planning."
+      },
+      {
+        "title": "Organize the work",
+        "description": "Break the plan into related Jira issues and tasks."
+      },
+      {
+        "title": "Coordinate updates",
+        "description": "Keep selected delivery updates connected to the originating product work."
+      }
+    ],
+    "foundation": "The open-source SDK includes a Jira Cloud adapter that can deliver a handover as an issue with a ZIP attachment. Confirm the released version and compatibility for your environment."
   },
   {
     "slug": "openspec",
@@ -74,7 +106,22 @@
       "jira",
       "github"
     ],
-    "annualPrice": 2499
+    "annualPrice": 2499,
+    "journey": [
+      {
+        "title": "Prepare product intent",
+        "description": "Bring the reviewed definition and delivery handover into the repository workflow."
+      },
+      {
+        "title": "Review delivery artifacts",
+        "description": "Review the definition and proposed implementation tasks together."
+      },
+      {
+        "title": "Check alignment",
+        "description": "Use repository checks to report alignment issues for the team to examine."
+      }
+    ],
+    "foundation": "The SDK provides the open-source foundation for product definitions and handovers. Confirm the released integration capabilities and plugin boundary for your environment."
   },
   {
     "slug": "semantics",
@@ -93,7 +140,22 @@
       "databricks",
       "openmetadata"
     ],
-    "annualPrice": 2499
+    "annualPrice": 2499,
+    "journey": [
+      {
+        "title": "Select product fields",
+        "description": "Identify the fields in a product payload that need shared meaning."
+      },
+      {
+        "title": "Connect to concepts",
+        "description": "Map a field such as a customer identifier to a shared business concept."
+      },
+      {
+        "title": "Review coverage",
+        "description": "Examine fields without a mapping and assess semantic coverage."
+      }
+    ],
+    "foundation": "The SDK provides the open-source foundation for product definitions and handovers. Confirm the released integration capabilities and plugin boundary for your environment."
   },
   {
     "slug": "aws-datazone",
@@ -112,7 +174,22 @@
       "openspec",
       "semantics"
     ],
-    "annualPrice": 1499
+    "annualPrice": 1499,
+    "journey": [
+      {
+        "title": "Start with a definition",
+        "description": "Select a reviewed product definition and the target DataZone environment."
+      },
+      {
+        "title": "Compare the target",
+        "description": "Examine existing metadata and the changes needed for the product."
+      },
+      {
+        "title": "Review the update",
+        "description": "Review proposed changes before carrying them forward."
+      }
+    ],
+    "foundation": "The SDK provides the open-source foundation for product definitions and handovers. Confirm the released integration capabilities and plugin boundary for your environment."
   },
   {
     "slug": "dawiso",
@@ -131,7 +208,22 @@
       "semantics",
       "openspec"
     ],
-    "annualPrice": 1899
+    "annualPrice": 1899,
+    "journey": [
+      {
+        "title": "Select a product definition",
+        "description": "Identify the ODPS definition and the corresponding Dawiso record."
+      },
+      {
+        "title": "Examine the mapping",
+        "description": "Review how product information maps to supported metadata."
+      },
+      {
+        "title": "Review changes",
+        "description": "Prepare supported updates for review in the catalog workflow."
+      }
+    ],
+    "foundation": "The SDK provides the open-source foundation for product definitions and handovers. Confirm the released integration capabilities and plugin boundary for your environment."
   },
   {
     "slug": "github",
@@ -150,7 +242,22 @@
       "openspec",
       "jira"
     ],
-    "annualPrice": 2199
+    "annualPrice": 2199,
+    "journey": [
+      {
+        "title": "Prepare the handover",
+        "description": "Bring product specifications and handover artifacts into a repository."
+      },
+      {
+        "title": "Review the changes",
+        "description": "Review the product changes alongside the delivery work in a pull request."
+      },
+      {
+        "title": "Connect delivery work",
+        "description": "Associate supported checks or tasks with the product work."
+      }
+    ],
+    "foundation": "The SDK provides the open-source foundation for product definitions and handovers. Confirm the released integration capabilities and plugin boundary for your environment."
   },
   {
     "slug": "datahub",
@@ -168,6 +275,21 @@
       "semantics",
       "openspec"
     ],
-    "annualPrice": 1899
+    "annualPrice": 1899,
+    "journey": [
+      {
+        "title": "Select a product",
+        "description": "Choose a product definition and the corresponding DataHub representation."
+      },
+      {
+        "title": "Compare metadata",
+        "description": "Examine differences between the definition and supported catalog metadata."
+      },
+      {
+        "title": "Review next steps",
+        "description": "Review the reported differences and any supported changes."
+      }
+    ],
+    "foundation": "The SDK provides the open-source foundation for product definitions and handovers. Confirm the released integration capabilities and plugin boundary for your environment."
   }
 ]

@@ -3758,3 +3758,23 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-bundle-example__result { display: flex; flex-direction: column; min-width: 215px; padding-left: 28px; border-left: 1px solid hsl(var(--border)); font-size: .85rem; }
 .sdk-bundle-example__result strong { color: hsl(var(--heading)); font-size: 1.75rem; line-height: 1.2; margin: 5px 0; }
 @media (max-width: 620px) { .sdk-bundle-example { grid-template-columns: 1fr; gap: 20px; } .sdk-bundle-example__result { padding: 18px 0 0; border-left: 0; border-top: 1px solid hsl(var(--border)); } }
+
+/* OpenMetadata plugin detail */
+.sdk-om-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 26px; }
+.sdk-om-hero-actions > a:not(.button) { color: hsl(var(--lime)); font-weight: 700; }
+.sdk-om-detail h2 { font-size: clamp(2rem, 3.4vw, 2.8rem); }
+.sdk-om-note { border-left: 3px solid hsl(var(--primary)); padding-left: 16px; font-size: .95rem; }
+.sdk-om-example { margin: 42px 0; padding: 28px; border: 1px solid hsl(var(--border)); border-radius: 10px; background: hsl(var(--card)); }
+.sdk-om-example h3 { margin: 0 0 12px; font-size: 1.45rem; }
+.sdk-om-example ol { margin: 24px 0 0; padding: 0; list-style: none; counter-reset: sdk-step; }
+.sdk-om-example li { counter-increment: sdk-step; display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: 12px; margin: 0; padding: 16px 0; border-top: 1px solid hsl(var(--border)); }
+.sdk-om-example li::before { content: '0' counter(sdk-step); grid-row: 1 / span 2; color: hsl(var(--primary)); font-size: .8rem; font-weight: 700; }
+.sdk-om-example li strong, .sdk-om-example li span { grid-column: 2; }
+.sdk-om-example li span { margin-top: 3px; }
+.sdk-om-boundary-intro { max-width: 760px; font-size: 1.1rem; }
+.sdk-om-boundary { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
+.sdk-om-boundary article { padding: 28px; background: hsl(var(--card)); border: 1px solid hsl(var(--card-border)); border-radius: 10px; }
+.sdk-om-boundary h3 { font-size: 1.35rem; }
+.sdk-om-boundary li { margin-bottom: 10px; }
+.sdk-om-boundary p:last-child { margin-bottom: 0; }
+@media (max-width: 620px) { .sdk-om-boundary { grid-template-columns: 1fr; } .sdk-om-example { padding: 22px; } }
