@@ -3719,6 +3719,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-detail li { margin-bottom: 12px; }
 .sdk-detail__aside { background: hsl(var(--card)); border: 1px solid hsl(var(--card-border)); border-radius: 10px; padding: 28px; }
 .sdk-detail__aside h3 { margin-top: 0; }
+.sdk-detail__daily { color: hsl(var(--primary)); font-size: 1.2rem; font-weight: 700; }
 .sdk-detail__aside .button { margin-top: 8px; }
 .sdk-cta { background: hsl(var(--navy)); color: hsl(var(--navy-foreground)); padding: 85px 0; }
 .sdk-cta h2 { color: white; }
