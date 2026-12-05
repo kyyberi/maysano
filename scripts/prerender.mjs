@@ -27,9 +27,9 @@ const kentaroHeroAlt = 'Kentaro navigates workplace uncertainty across meetings,
 const plugins = JSON.parse(await readFile(new URL('../src/content/sdkPlugins.json', import.meta.url), 'utf8'))
 
 const pluginPages = [
-  { slug: '', title: 'ODPS Data Product SDK Plugins', description: 'Explore planned professional plugins for the open-source ODPS Data Product SDK.' },
-  { slug: 'shop', title: 'SDK Plugin Collection', description: 'Explore planned plugins for data platforms, catalogs, semantics and delivery workflows.' },
-  { slug: 'getting-started', title: 'Getting Started with SDK Plugins', description: 'Explore the planned path from purchase to installing and using an SDK plugin.' },
+  { slug: '', title: 'ODPS Data Product SDK Plugins', description: 'Explore professional plugins for the open-source ODPS Data Product SDK.' },
+  { slug: 'shop', title: 'SDK Plugin Collection', description: 'Explore plugins for data platforms, catalogs, semantics and delivery workflows.' },
+  { slug: 'getting-started', title: 'Getting Started with SDK Plugins', description: 'Explore the path from purchase to installing and using an SDK plugin.' },
   ...plugins.map((plugin) => ({ slug: plugin.slug, title: plugin.name, description: plugin.summary })),
 ].map(({ slug, title, description }) => {
   const path = `/sdk-plugins/${slug ? `${slug}/` : ''}`
