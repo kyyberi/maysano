@@ -2,7 +2,7 @@
   {
     "slug": "databricks",
     "name": "Databricks Professional",
-    "summary": "Manage selected data product workflows across Unity Catalog, Marketplace and Ontos.",
+    "summary": "Review Unity Catalog changes, manage selected Marketplace workflows and compare platform metadata with product definitions.",
     "platform": "Databricks",
     "audience": "Data platform teams, data product managers and Databricks administrators",
     "features": [
@@ -21,7 +21,7 @@
   {
     "slug": "openmetadata",
     "name": "OpenMetadata Professional",
-    "summary": "Extend OpenMetadata workflows with advanced operations for data product management.",
+    "summary": "Review bulk metadata changes, support product lifecycle workflows and map custom properties.",
     "platform": "OpenMetadata",
     "audience": "Metadata platform owners, data product teams and governance teams",
     "features": [
@@ -41,7 +41,7 @@
   {
     "slug": "jira",
     "name": "Jira Professional",
-    "summary": "Connect data product plans to coordinated work in Jira.",
+    "summary": "Turn reviewed product plans into related Jira issues and coordinate selected updates.",
     "platform": "Jira",
     "audience": "Data product managers, delivery leads and engineering teams",
     "features": [
@@ -60,7 +60,7 @@
   {
     "slug": "openspec",
     "name": "OpenSpec Professional",
-    "summary": "Connect product definitions and delivery handovers to repository review workflows.",
+    "summary": "Prepare repository handovers and check alignment between product definitions and delivery artifacts.",
     "platform": "Repository workflows",
     "audience": "Product owners, software and data engineers, and platform teams",
     "features": [
@@ -79,7 +79,7 @@
   {
     "slug": "semantics",
     "name": "Semantics Professional",
-    "summary": "Connect product fields to shared business concepts and assess semantic coverage.",
+    "summary": "Map product fields to shared concepts and review semantic coverage across products.",
     "platform": "Semantic vocabularies",
     "audience": "Semantic modelers, data product managers, governance and interoperability teams",
     "features": [
@@ -98,7 +98,7 @@
   {
     "slug": "aws-datazone",
     "name": "AWS DataZone Professional",
-    "summary": "Manage data product workflows in Amazon DataZone from a shared product definition.",
+    "summary": "Discover DataZone assets and prepare product changes from shared definitions.",
     "platform": "Amazon DataZone",
     "audience": "AWS platform teams, data product managers and governance teams",
     "features": [
@@ -117,7 +117,7 @@
   {
     "slug": "dawiso",
     "name": "Dawiso Professional",
-    "summary": "Connect data product definitions and selected workflows with Dawiso.",
+    "summary": "Compare product definitions with Dawiso metadata and prepare supported updates for review.",
     "platform": "Dawiso",
     "audience": "Dawiso users, data product teams and metadata managers",
     "features": [
@@ -136,7 +136,7 @@
   {
     "slug": "github",
     "name": "GitHub Professional",
-    "summary": "Bring product specifications into GitHub review and delivery workflows.",
+    "summary": "Bring product handovers, pull request checks and delivery tasks into GitHub workflows.",
     "platform": "GitHub",
     "audience": "Data product teams, maintainers and platform engineers",
     "features": [
@@ -155,7 +155,7 @@
   {
     "slug": "datahub",
     "name": "DataHub Professional",
-    "summary": "Connect product definitions to selected DataHub workflows.",
+    "summary": "Compare product definitions with DataHub metadata and prepare supported changes for review.",
     "platform": "DataHub",
     "audience": "DataHub platform owners, product managers and governance teams",
     "features": [

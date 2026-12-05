@@ -3749,3 +3749,12 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-overview__featured .sdk-section-head p:not(.eyebrow) { max-width: 620px; margin: 16px 0 0; }
 .sdk-overview__lead { max-width: 760px; font-size: 1.1rem; }
 .sdk-overview__note { max-width: 860px; margin: 22px 0 0; font-size: .95rem; }
+
+.sdk-card__price-basis { display: block; color: hsl(var(--muted-foreground)); font-size: .75rem; font-weight: 500; margin-top: 4px; }
+.sdk-detail__example-label { color: hsl(var(--primary)); font-size: .75rem; font-weight: 700; letter-spacing: .08em; margin: 32px 0 8px; }
+.sdk-bundle-example { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 35px; align-items: center; margin-top: 20px; padding: 28px; background: hsl(var(--card)); border: 1px solid hsl(var(--card-border)); border-radius: 10px; }
+.sdk-bundle-example h3 { font-size: 1.3rem; margin-bottom: 8px; }
+.sdk-bundle-example p:last-child { margin-bottom: 0; max-width: 650px; }
+.sdk-bundle-example__result { display: flex; flex-direction: column; min-width: 215px; padding-left: 28px; border-left: 1px solid hsl(var(--border)); font-size: .85rem; }
+.sdk-bundle-example__result strong { color: hsl(var(--heading)); font-size: 1.75rem; line-height: 1.2; margin: 5px 0; }
+@media (max-width: 620px) { .sdk-bundle-example { grid-template-columns: 1fr; gap: 20px; } .sdk-bundle-example__result { padding: 18px 0 0; border-left: 0; border-top: 1px solid hsl(var(--border)); } }
