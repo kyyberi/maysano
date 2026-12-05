@@ -24,7 +24,19 @@ const kentaroOgImage = 'https://maysano.com/og/kentaro-business-experience.jpg'
 const kentaroOgImageAlt = 'Kentaro, an AI agent, and a business owner working together in an office.'
 const kentaroHeroAlt = 'Kentaro navigates workplace uncertainty across meetings, requests and paperwork.'
 
+const plugins = JSON.parse(await readFile(new URL('../src/content/sdkPlugins.json', import.meta.url), 'utf8'))
+
+const pluginPages = [
+  { slug: '', title: 'ODPS Data Product SDK Plugins', description: 'Explore planned professional plugins for the open-source ODPS Data Product SDK.' },
+  { slug: 'shop', title: 'SDK Plugin Collection', description: 'Explore planned plugins for data platforms, catalogs, semantics and delivery workflows.' },
+  ...plugins.map((plugin) => ({ slug: plugin.slug, title: plugin.name, description: plugin.summary })),
+].map(({ slug, title, description }) => {
+  const path = `/sdk-plugins/${slug ? `${slug}/` : ''}`
+  return { pathname: path, outputPath: `${outputDirectory}${path.slice(1)}index.html`, title: `${title} | Maysano`, description, canonical: `https://maysano.com${path}`, ogType: 'website', assetPrefix: slug ? '../../' : '../' }
+})
+
 const pages = [
+  ...pluginPages,
   {
     pathname: '/',
     outputPath,

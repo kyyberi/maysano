@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "databricks",
+    "name": "Databricks Professional",
+    "summary": "Manage selected data product workflows across Unity Catalog, Marketplace and Ontos.",
+    "platform": "Databricks",
+    "audience": "Data platform teams, data product managers and Databricks administrators",
+    "features": [
+      "Prepare and review supported Unity Catalog changes",
+      "Manage selected Marketplace publishing workflows and Ontos assets",
+      "Compare platform metadata with product or contract definitions"
+    ],
+    "example": "A team reviews a proposed change to registered assets before an authorized user applies it.",
+    "prerequisites": "Supported APIs, privileges, versions and deployment requirements remain to be confirmed.",
+    "related": [
+      "semantics",
+      "openmetadata"
+    ]
+  },
+  {
+    "slug": "openmetadata",
+    "name": "OpenMetadata Professional",
+    "summary": "Extend OpenMetadata workflows with advanced operations for data product management.",
+    "platform": "OpenMetadata",
+    "audience": "Metadata platform owners, data product teams and governance teams",
+    "features": [
+      "Review and perform bulk operations",
+      "Support product lifecycle workflows and advanced custom-property mappings",
+      "Add CI/CD validation for product definitions and contracts"
+    ],
+    "example": "A team reviews a batch of product metadata changes before applying selected updates.",
+    "prerequisites": "Supported versions, batch limits, lifecycle mappings and approval behavior remain to be confirmed.",
+    "related": [
+      "jira",
+      "openspec",
+      "semantics"
+    ]
+  },
+  {
+    "slug": "jira",
+    "name": "Jira Professional",
+    "summary": "Connect data product plans to coordinated work in Jira.",
+    "platform": "Jira",
+    "audience": "Data product managers, delivery leads and engineering teams",
+    "features": [
+      "Create portfolios or groups of related work",
+      "Break product plans into issues and tasks",
+      "Synchronize selected updates between planning artifacts and Jira"
+    ],
+    "example": "A reviewed handover becomes a structured set of delivery issues linked to the originating product.",
+    "prerequisites": "Supported editions, permissions, issue types, fields and synchronization behavior remain to be confirmed.",
+    "related": [
+      "openspec",
+      "openmetadata"
+    ]
+  },
+  {
+    "slug": "openspec",
+    "name": "OpenSpec Professional",
+    "summary": "Connect product definitions and delivery handovers to repository review workflows.",
+    "platform": "Repository workflows",
+    "audience": "Product owners, software and data engineers, and platform teams",
+    "features": [
+      "Prepare repository handovers",
+      "Support pull request review gates",
+      "Check alignment and integrate validation into CI pipelines"
+    ],
+    "example": "A team reviews a product definition and proposed implementation tasks together in a pull request.",
+    "prerequisites": "Repository providers, authentication, validation scope and review behavior remain to be confirmed.",
+    "related": [
+      "jira",
+      "github"
+    ]
+  },
+  {
+    "slug": "semantics",
+    "name": "Semantics Professional",
+    "summary": "Connect product fields to shared business concepts and assess semantic coverage.",
+    "platform": "Semantic vocabularies",
+    "audience": "Semantic modelers, data product managers, governance and interoperability teams",
+    "features": [
+      "Map payload paths to concepts and external vocabularies",
+      "Support SKOS mappings",
+      "Assess semantic coverage and generate supported Turtle artifacts"
+    ],
+    "example": "A team maps a customer identifier to a shared concept and reviews fields without a mapping.",
+    "prerequisites": "The semantics profile, formats, metrics, validation and generated artifact scope remain to be confirmed.",
+    "related": [
+      "databricks",
+      "openmetadata"
+    ]
+  },
+  {
+    "slug": "aws-datazone",
+    "name": "AWS DataZone Professional",
+    "summary": "Manage data product workflows in Amazon DataZone from a shared product definition.",
+    "platform": "Amazon DataZone",
+    "audience": "AWS platform teams, data product managers and governance teams",
+    "features": [
+      "Discover existing products and assets",
+      "Prepare product creation and updates from supported definitions",
+      "Review planned changes before execution"
+    ],
+    "example": "A team compares a reviewed definition with a target product and examines proposed changes.",
+    "prerequisites": "Supported API operations, IAM permissions, regions and failure handling remain to be confirmed.",
+    "related": [
+      "openspec",
+      "semantics"
+    ]
+  },
+  {
+    "slug": "dawiso",
+    "name": "Dawiso Professional",
+    "summary": "Connect data product definitions and selected workflows with Dawiso.",
+    "platform": "Dawiso",
+    "audience": "Dawiso users, data product teams and metadata managers",
+    "features": [
+      "Discover supported metadata",
+      "Map and compare product definitions",
+      "Prepare supported updates for review"
+    ],
+    "example": "A team reviews a proposed mapping between an ODPS product definition and a Dawiso record.",
+    "prerequisites": "API access, operations, versions, partnership and release scope remain to be confirmed.",
+    "related": [
+      "semantics",
+      "openspec"
+    ]
+  },
+  {
+    "slug": "github",
+    "name": "GitHub Professional",
+    "summary": "Bring product specifications into GitHub review and delivery workflows.",
+    "platform": "GitHub",
+    "audience": "Data product teams, maintainers and platform engineers",
+    "features": [
+      "Create or update repository handover artifacts",
+      "Support pull request checks",
+      "Connect product work to issues or delivery tasks"
+    ],
+    "example": "A team reviews product changes alongside delivery work in a repository.",
+    "prerequisites": "API permissions, repository layout, supported checks and the boundary with OpenSpec remain to be confirmed.",
+    "related": [
+      "openspec",
+      "jira"
+    ]
+  },
+  {
+    "slug": "datahub",
+    "name": "DataHub Professional",
+    "summary": "Connect product definitions to selected DataHub workflows.",
+    "platform": "DataHub",
+    "audience": "DataHub platform owners, product managers and governance teams",
+    "features": [
+      "Discover and compare supported product metadata",
+      "Prepare reviewed changes where supported by the platform API and implementation"
+    ],
+    "example": "A team compares a product definition with its DataHub representation and reviews the differences.",
+    "prerequisites": "API approach, versions, entity mapping, authentication and supported operations remain to be confirmed.",
+    "related": [
+      "semantics",
+      "openspec"
+    ]
+  }
+]

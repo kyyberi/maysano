@@ -10,6 +10,7 @@ type KentaroRouteProps = {
 
 type RouteComponent = ComponentType<Record<string, never>>
 
+const SdkPluginsRoute = lazy(() => import('./components/SdkPlugins').then((module) => ({ default: module.SdkPluginsPage })))
 const InsightRoutes = lazy(() => import('./components/InsightRoutes').then((module) => ({ default: module.InsightRoutes })))
 const KentaroRoute = lazy(() => import('./components/Kentaro').then((module) => ({ default: module.KentaroPage })))
 const KentaroWhyRoute = lazy(() => import('./components/KentaroWhy').then((module) => ({ default: module.KentaroWhyPage })))
@@ -20,8 +21,13 @@ type AppProps = {
   pathname?: string
 }
 
-export function AppContent({ pathname = '/', InsightRenderer, KentaroRenderer, KentaroWhyRenderer, ArchitectureRenderer, HomeRenderer }: AppProps & { InsightRenderer?: ComponentType<InsightRouteProps>; KentaroRenderer?: ComponentType<KentaroRouteProps>; KentaroWhyRenderer?: RouteComponent; ArchitectureRenderer?: RouteComponent; HomeRenderer?: RouteComponent }) {
+export function AppContent({ pathname = '/', InsightRenderer, KentaroRenderer, KentaroWhyRenderer, ArchitectureRenderer, HomeRenderer, SdkPluginsRenderer }: AppProps & { InsightRenderer?: ComponentType<InsightRouteProps>; KentaroRenderer?: ComponentType<KentaroRouteProps>; KentaroWhyRenderer?: RouteComponent; ArchitectureRenderer?: RouteComponent; HomeRenderer?: RouteComponent; SdkPluginsRenderer?: ComponentType<InsightRouteProps> }) {
   const path = pathname.replace(/\/+$/, '') || '/'
+
+  if (path === '/sdk-plugins' || path.startsWith('/sdk-plugins/')) {
+    if (SdkPluginsRenderer) return <SdkPluginsRenderer pathname={path} />
+    return <Suspense fallback={null}><SdkPluginsRoute pathname={path} /></Suspense>
+  }
 
   if (path.startsWith('/insights')) {
     if (InsightRenderer) return <InsightRenderer pathname={path} />
