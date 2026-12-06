@@ -3887,3 +3887,6 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-license { padding: 20px; margin-bottom: 24px; border: 1px solid hsl(var(--card-border)); border-radius: 8px; background: hsl(var(--card)); }
 .sdk-flow-example__details .sdk-flow-license p { margin: 0 0 10px; font-size: .9rem; }
 .sdk-flow-example__details .sdk-flow-license p:last-child { margin-bottom: 0; }
+
+.sdk-flow-savings .sdk-flow-savings__break-even { color: hsl(80 20% 87%); font-size: .83rem; margin: 18px 0 0; padding-top: 15px; border-top: 1px solid hsl(0 0% 100% / .24); }
+.sdk-flow-savings__break-even strong { color: white; display: block; margin-top: 4px; font-size: 1.05rem; }
