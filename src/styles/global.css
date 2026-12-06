@@ -3704,6 +3704,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-extensions-title { margin: 32px 0 16px; font-size: 1.55rem; line-height: 1.2; color: hsl(var(--heading)); }
 .sdk-value-callout { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; padding: 24px 28px; background: hsl(var(--card)); border-radius: 8px; }
 .sdk-value-callout p { margin: 0; }
+.sdk-quickstart-note { margin: 24px 0 18px; }
 .sdk-problem__evidence { margin-top: 24px; padding: 20px 22px; background: hsl(80 24% 91%); border-radius: 8px; font-size: .9rem; }
 .sdk-problem__evidence p { margin: 0 0 12px; }
 .sdk-problem__evidence .eyebrow { margin-bottom: 10px; }
