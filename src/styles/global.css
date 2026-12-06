@@ -3896,3 +3896,9 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-method { margin-top: 20px; padding: 16px 20px; border: 1px solid hsl(var(--card-border)); border-radius: 8px; background: hsl(var(--card)); scroll-margin-top: 100px; }
 .sdk-flow-method summary { color: hsl(var(--heading)); font-weight: 700; cursor: pointer; }
 .sdk-flow-method p { font-size: .9rem; line-height: 1.6; margin: 14px 0 0; }
+
+.sdk-card:has(.sdk-card__savings) > p { flex: 1; }
+.sdk-card__savings { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin: 0 0 20px; padding-top: 18px; border-top: 1px solid hsl(var(--border)); }
+.sdk-card__savings span { color: hsl(var(--primary)); font-size: .75rem; font-weight: 700; }
+.sdk-card__savings strong { color: hsl(var(--heading)); font-size: clamp(1.8rem, 2.7vw, 2.3rem); line-height: 1.15; letter-spacing: -.03em; }
+.sdk-card__savings a { font-size: .8rem; font-weight: 700; }
