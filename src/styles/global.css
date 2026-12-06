@@ -3854,7 +3854,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-savings .sdk-flow-savings__label { color: hsl(var(--primary)); font-size: .7rem; font-weight: 700; letter-spacing: .07em; margin: 0 0 16px; }
 .sdk-flow-savings__values { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .sdk-flow-savings__values div { display: flex; flex-direction: column; }
-.sdk-flow-savings__values strong { color: hsl(var(--heading)); font-size: 1.35rem; line-height: 1.2; }
+.sdk-flow-savings__values strong { color: hsl(var(--muted-foreground)); font-size: 1.35rem; line-height: 1.2; }
 .sdk-flow-savings__values span { color: hsl(var(--muted-foreground)); font-size: .75rem; font-weight: 700; letter-spacing: .04em; margin-bottom: 6px; }
 .sdk-flow-savings .sdk-flow-savings__note { color: hsl(var(--foreground)); font-size: .8rem; line-height: 1.6; margin: 18px 0 0; }
 .sdk-flow-savings__note a { color: hsl(var(--primary)); }
@@ -3878,13 +3878,14 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-method summary { color: hsl(var(--heading)); font-weight: 700; cursor: pointer; }
 .sdk-flow-method p { font-size: .9rem; line-height: 1.6; margin: 14px 0 0; }
 
-.sdk-card--featured { padding: 0; overflow: hidden; display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
+.sdk-card--catalog, .sdk-card--featured { padding: 0; overflow: hidden; }
+.sdk-card--featured { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
 .sdk-card__offer { display: flex; flex-direction: column; flex: 1; padding: 26px; background: hsl(80 24% 91%); }
 .sdk-card__offer > p { flex: 1; }
 .sdk-card__license { display: flex; flex-direction: column; margin-top: auto; }
 .sdk-card__license strong { font-size: 1.55rem; }
 .sdk-card__savings { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin: 0 26px; padding: 18px 0; border-top: 1px solid hsl(var(--border)); }
-.sdk-card__bottom--featured { justify-content: flex-end; border-top: 0; padding: 0 26px 26px; }
+.sdk-card__bottom--featured { justify-content: flex-end; border-top: 0; padding: 20px 26px 26px; }
 .sdk-card__savings span { color: hsl(var(--primary)); font-size: .75rem; font-weight: 700; }
 .sdk-card__savings strong { color: hsl(var(--muted-foreground)); font-size: 1.45rem; line-height: 1.15; letter-spacing: -.02em; }
 .sdk-card__savings a { margin-top: auto; font-size: .8rem; font-weight: 700; }
