@@ -3740,6 +3740,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-card__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 16px; border-top: 1px solid hsl(var(--border)); font-size: .85rem; font-weight: 700; }
 .sdk-terms { display: grid; gap: 1px; background: hsl(var(--border)); border: 1px solid hsl(var(--border)); border-radius: 10px; overflow: hidden; margin-top: 32px; }
 .sdk-terms { grid-template-columns: repeat(4, 1fr); }
+@media (min-width: 621px) { .sdk-next-steps { grid-template-columns: repeat(3, 1fr); } }
 .sdk-terms article { background: hsl(var(--background)); padding: 28px; }
 .sdk-terms span { display: block; color: hsl(var(--primary)); font-size: .76rem; font-weight: 700; letter-spacing: .06em; margin-bottom: 25px; }
 .sdk-terms h3 { font-size: 1.2rem; }
@@ -3820,9 +3821,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-support { background: hsl(80 24% 91%); }
 .sdk-support__layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 70px; }
 .sdk-support__lead { max-width: 600px; font-size: 1.1rem; }
-.sdk-support__details { max-width: 620px; }
 .sdk-support__details p:first-child { margin-top: 0; }
-.sdk-support__details p:last-child { margin-bottom: 0; }
 @media (max-width: 700px) { .sdk-support__layout { grid-template-columns: 1fr; gap: 18px; } }
 
 /* Overview hero: a compact customer journey alongside the offer. */
