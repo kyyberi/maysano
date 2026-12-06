@@ -3826,6 +3826,14 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-journey__steps li div { display: flex; flex-direction: column; line-height: 1.3; }
 .sdk-journey__steps strong { color: white; font-size: .92rem; }
 .sdk-journey__steps li div span { color: hsl(80 20% 82%); font-size: .79rem; }
+.sdk-journey__paths { border-top: 1px solid hsl(80 25% 80% / .18); padding-top: 17px; }
+.sdk-journey__paths > span { display: block; color: hsl(80 20% 82%); font-size: .64rem; font-weight: 700; letter-spacing: .1em; margin-bottom: 10px; }
+.sdk-journey__paths > div { display: flex; align-items: center; gap: 9px; }
+.sdk-journey__path { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: 10px 12px; border: 1px solid hsl(80 25% 80% / .2); border-radius: 8px; text-decoration: none; }
+.sdk-journey__path:hover, .sdk-journey__path:focus-visible { border-color: hsl(var(--lime)); }
+.sdk-journey__path strong { color: white; font-size: .8rem; }
+.sdk-journey__path small { color: hsl(80 20% 82%); font-size: .7rem; }
+.sdk-journey__or { color: hsl(80 20% 82%); font-size: .72rem; }
 .sdk-journey figcaption { color: hsl(80 20% 82%); font-size: .7rem; line-height: 1.4; margin-top: 14px; }
 @media (max-width: 1000px) { .sdk-overview-hero__grid { grid-template-columns: 1fr; gap: 40px; } .sdk-journey { max-width: 610px; } }
 @media (max-width: 420px) { .sdk-journey { padding: 20px; } .sdk-journey__heading h2 { font-size: 1.2rem; } }
