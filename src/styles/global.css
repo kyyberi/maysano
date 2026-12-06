@@ -3892,7 +3892,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-method summary { color: hsl(var(--heading)); font-weight: 700; cursor: pointer; }
 .sdk-flow-method p { font-size: .9rem; line-height: 1.6; margin: 14px 0 0; }
 
-.sdk-card--featured { padding: 0; overflow: hidden; }
+.sdk-card--featured { padding: 0; overflow: hidden; display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
 .sdk-card__offer { display: flex; flex-direction: column; flex: 1; padding: 26px; background: hsl(80 24% 91%); }
 .sdk-card__offer > p { flex: 1; }
 .sdk-card__license { display: flex; flex-direction: column; }
@@ -3901,7 +3901,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-card__bottom--featured { justify-content: flex-end; border-top: 0; padding: 0 26px 26px; }
 .sdk-card__savings span { color: hsl(var(--primary)); font-size: .75rem; font-weight: 700; }
 .sdk-card__savings strong { color: hsl(var(--muted-foreground)); font-size: 1.45rem; line-height: 1.15; letter-spacing: -.02em; }
-.sdk-card__savings a { font-size: .8rem; font-weight: 700; }
+.sdk-card__savings a { margin-top: auto; font-size: .8rem; font-weight: 700; }
 
 .sdk-flow-card__time { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 8px; margin: 4px 0 8px; }
 .sdk-flow-card__money .sdk-flow-card__time b { font-size: .88rem; letter-spacing: 0; }
