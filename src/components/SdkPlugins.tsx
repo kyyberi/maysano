@@ -97,9 +97,10 @@ const flows = [
 const sdkDocumentation = 'https://github.com/Open-Data-Product-Initiative/odp-agent-sdk/blob/678949a/'
 function FlowCard({ flow, href, showSummary = false }: { flow: typeof flows[number]; href: string; showSummary?: boolean }) {
   const plugin = plugins.find(item => item.slug === flow.pluginSlug)!
+  const logo = platformLogos.find(platform => platform.slug === flow.pluginSlug)
   const hours = (flow.beforeHours - flow.afterHours) * exampleRunsPerYear
   const value = (hours * exampleHourlyRate).toLocaleString('en-US', { maximumFractionDigits: 0 })
-  return <a href={href}><div className="sdk-flow-card__offer"><span>{flow.tag}</span><strong>{flow.title}</strong>{showSummary && <p>{flow.summary}</p>}<div className="sdk-flow-summary"><div><span>Plugin license / year</span><b>USD {plugin.annualPrice.toLocaleString('en-US')}</b></div></div></div><div className="sdk-flow-card__money"><small>ILLUSTRATIVE / YEAR</small><div className="sdk-flow-card__time"><span>Time saved</span><b>{hours} hours</b></div><span>Money saved / year*</span><b>USD {value}</b></div></a>
+  return <a href={href}><div className="sdk-flow-card__offer"><span className="sdk-card__platform">{logo && <img src={logo.image} alt="" width="32" height="32" />}<span>{flow.tag}</span></span><strong>{flow.title}</strong>{showSummary && <p>{flow.summary}</p>}<div className="sdk-flow-summary sdk-card__license"><span className="sdk-card__price-basis">Annual license price</span><strong>{priceLabel(plugin)}</strong><small className="sdk-card__price-basis">per production installation</small></div></div><div className="sdk-flow-card__money"><small>ILLUSTRATIVE / YEAR</small><div className="sdk-flow-card__time"><span>Time saved</span><b>{hours} hours</b></div><span>Money saved / year*</span><b>USD {value}</b></div></a>
 }
 function FlowSavings({ beforeHours, afterHours, pluginSlug }: { beforeHours: number; afterHours: number; pluginSlug: string }) {
   const plugin = plugins.find(item => item.slug === pluginSlug)!
