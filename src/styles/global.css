@@ -3757,6 +3757,16 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-overview__lead { max-width: 760px; font-size: 1.1rem; }
 .sdk-overview__note { max-width: 860px; margin: 22px 0 0; font-size: .95rem; }
 
+.sdk-savings { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 34px; margin-top: 22px; padding: 24px 28px; background: hsl(var(--navy)); color: white; border-radius: 10px; }
+.sdk-savings__intro span { display: block; color: hsl(var(--lime)); font-size: .72rem; font-weight: 700; letter-spacing: .08em; margin-bottom: 8px; }
+.sdk-savings__intro strong { font-size: 1.15rem; }
+.sdk-savings__metric { display: flex; flex-direction: column; border-left: 1px solid hsl(0 0% 100% / .22); padding-left: 30px; }
+.sdk-savings__metric strong { font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1.15; white-space: nowrap; }
+.sdk-savings__metric span { color: hsl(80 20% 87%); font-size: .85rem; margin-top: 6px; }
+.sdk-savings__note { max-width: 1050px; font-size: .84rem; line-height: 1.6; }
+@media (max-width: 700px) { .sdk-savings { grid-template-columns: 1fr 1fr; gap: 20px; padding: 22px; } .sdk-savings__intro { grid-column: 1 / -1; } .sdk-savings__metric { padding-left: 15px; } .sdk-savings__metric strong { font-size: 1.4rem; } }
+
+
 .sdk-card__price-basis { display: block; color: hsl(var(--muted-foreground)); font-size: .75rem; font-weight: 500; margin-top: 4px; }
 .sdk-detail__example-label { color: hsl(var(--primary)); font-size: .75rem; font-weight: 700; letter-spacing: .08em; margin: 32px 0 8px; }
 .sdk-bundle-example { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 35px; align-items: center; margin-top: 20px; padding: 28px; background: hsl(var(--card)); border: 1px solid hsl(var(--card-border)); border-radius: 10px; }
