@@ -3743,6 +3743,13 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-setup__code { overflow-x: auto; background: hsl(var(--navy)); color: hsl(var(--navy-foreground)); border-radius: 8px; padding: 18px; font-size: .9rem; line-height: 1.7; }
 @media (max-width: 800px) { .sdk-setup { grid-template-columns: 1fr; gap: 30px; } }
 
+.sdk-platforms { background: hsl(var(--card)); border-bottom: 1px solid hsl(var(--border)); }
+.sdk-platforms__logos { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px 34px; padding-top: 30px; padding-bottom: 30px; }
+.sdk-platforms__logos a { display: inline-flex; align-items: center; gap: 10px; color: hsl(var(--heading)); text-decoration: none; font-size: 1.05rem; font-weight: 700; letter-spacing: -.02em; }
+.sdk-platforms__logos a:hover { color: hsl(var(--primary)); }
+.sdk-platforms__logos img { width: 36px; height: 36px; object-fit: contain; }
+@media (max-width: 620px) { .sdk-platforms__logos { justify-content: flex-start; gap: 22px 28px; } .sdk-platforms__logos a { font-size: .95rem; } .sdk-platforms__logos img { width: 30px; height: 30px; } }
+
 .sdk-overview__status { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: hsl(80 20% 87%); font-size: .95rem; }
 .sdk-overview__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; margin-top: 26px; }
 .sdk-overview__actions > a:not(.button) { color: hsl(var(--lime)); font-weight: 700; }
