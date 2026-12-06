@@ -3701,19 +3701,20 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-split > div:last-child { font-size: 1.13rem; max-width: 600px; }
 .sdk-problem__columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 70px; }
 .sdk-problem__columns p:not(.eyebrow) { max-width: 590px; font-size: 1.05rem; line-height: 1.6; }
-.sdk-connected { margin: 48px 0 0; padding: 30px; border-radius: 12px; background: hsl(var(--navy)); color: hsl(80 20% 87%); }
-.sdk-connected figcaption { display: flex; flex-direction: column; gap: 6px; margin-bottom: 24px; }
-.sdk-connected figcaption span, .sdk-connected__node > span, .sdk-connected__destinations > span { color: hsl(var(--lime)); font-size: .68rem; font-weight: 700; letter-spacing: .08em; }
-.sdk-connected__flow { display: grid; grid-template-columns: 1fr auto 1.2fr auto 1fr auto 1.1fr; gap: 12px; align-items: center; }
-.sdk-connected__node { min-height: 112px; padding: 16px; border: 1px solid hsl(80 25% 80% / .35); border-radius: 8px; display: flex; flex-direction: column; justify-content: center; gap: 7px; }
-.sdk-connected__node strong, .sdk-connected__destinations strong { color: white; font-size: .98rem; line-height: 1.35; }
-.sdk-connected__node--sdk { background: hsl(80 27% 76% / .14); border-color: hsl(var(--lime)); }
-.sdk-connected__arrow { color: hsl(var(--lime)); font-size: 1.5rem; }
-.sdk-connected__destinations { display: flex; flex-direction: column; gap: 8px; }
-.sdk-connected__destinations div { display: grid; gap: 8px; }
-.sdk-connected__destinations strong { padding: 10px 12px; border: 1px solid hsl(80 25% 80% / .35); border-radius: 7px; }
-@media (max-width: 900px) { .sdk-connected__flow { grid-template-columns: 1fr; gap: 8px; } .sdk-connected__node { min-height: 0; } .sdk-connected__arrow { transform: rotate(90deg); justify-self: center; line-height: 1; } .sdk-connected__destinations div { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 480px) { .sdk-connected { padding: 22px; } .sdk-connected__destinations div { grid-template-columns: 1fr; } }
+.sdk-connected { margin: 48px 0 0; padding: 36px; border-radius: 12px; background: hsl(var(--navy)); color: hsl(80 20% 87%); }
+.sdk-connected figcaption { display: flex; flex-direction: column; gap: 8px; }
+.sdk-connected figcaption span, .sdk-connected__flow span { color: hsl(var(--lime)); font-size: .7rem; font-weight: 700; letter-spacing: .08em; }
+.sdk-connected figcaption strong { color: white; font-size: 1.45rem; }
+.sdk-connected__flow { display: grid; grid-template-columns: 1fr 1.4fr 1fr; align-items: center; gap: 54px; margin: 32px 0 24px; }
+.sdk-connected__side { display: grid; gap: 13px; }
+.sdk-connected__side strong { display: flex; align-items: center; gap: 10px; color: white; font-size: 1rem; }
+.sdk-connected__hub { position: relative; padding: 24px; border-radius: 10px; background: hsl(80 25% 90%); color: hsl(var(--heading)); display: grid; gap: 7px; }
+.sdk-connected__hub::before, .sdk-connected__hub::after { content: ''; position: absolute; width: 54px; top: 50%; border-top: 2px solid hsl(var(--lime)); }
+.sdk-connected__hub::before { right: 100%; } .sdk-connected__hub::after { left: 100%; }
+.sdk-connected__hub > span, .sdk-connected__hub div span { color: hsl(var(--primary)); }
+.sdk-connected__hub > strong { font-size: 1.3rem; }
+.sdk-connected__hub div { border-top: 1px solid hsl(var(--border)); margin-top: 10px; padding-top: 14px; display: grid; gap: 5px; }
+@media (max-width: 700px) { .sdk-connected { padding: 25px; } .sdk-connected__flow { grid-template-columns: 1fr; gap: 30px; } .sdk-connected__hub::before, .sdk-connected__hub::after { left: 50%; width: 0; height: 30px; border-top: 0; border-left: 2px solid hsl(var(--lime)); } .sdk-connected__hub::before { top: auto; bottom: 100%; } .sdk-connected__hub::after { top: 100%; } }
 .sdk-problem__evidence { margin-top: 48px; padding: 28px 30px; background: hsl(80 24% 91%); border: 1px solid hsl(var(--border)); border-radius: 10px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 12px 48px; align-items: center; }
 .sdk-problem__evidence p { margin: 0; }
 .sdk-problem__evidence .eyebrow { margin-bottom: 10px; }
