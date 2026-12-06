@@ -3705,6 +3705,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-ecosystem img, .sdk-ecosystem svg { display: block; width: 100%; height: auto; }
 .sdk-ecosystem figcaption { margin-top: 14px; color: hsl(var(--muted-foreground)); font-size: .85rem; }
 .sdk-section .sdk-extensions-title { margin: 32px 0 16px; font-size: 1.55rem; line-height: 1.2; color: hsl(var(--heading)); }
+.sdk-button--secondary { background: transparent; border-color: hsl(var(--primary)); color: hsl(var(--primary)); }
 .sdk-value-callout { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; padding: 24px 28px; background: hsl(var(--card)); border-radius: 8px; }
 .sdk-value-callout p { margin: 0; }
 .sdk-quickstart-note { margin: 24px 0 18px; }
