@@ -3883,3 +3883,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-summary-note { font-size: .85rem; margin: 16px 0 0; max-width: 800px; }
 @media (max-width: 900px) { .sdk-flow-preview__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .sdk-flow-preview__grid { grid-template-columns: 1fr; } }
+
+.sdk-flow-license { padding: 20px; margin-bottom: 24px; border: 1px solid hsl(var(--card-border)); border-radius: 8px; background: hsl(var(--card)); }
+.sdk-flow-example__details .sdk-flow-license p { margin: 0 0 10px; font-size: .9rem; }
+.sdk-flow-example__details .sdk-flow-license p:last-child { margin-bottom: 0; }
