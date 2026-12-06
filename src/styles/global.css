@@ -3851,14 +3851,15 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 @media (max-width: 900px) { .sdk-flow-index { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sdk-flow-example { gap: 35px; } }
 @media (max-width: 620px) { .sdk-flow-preview__grid, .sdk-flow-example { grid-template-columns: 1fr; } .sdk-flow-example { gap: 22px; padding: 40px 0; } .sdk-flow-index { grid-template-columns: 1fr; gap: 10px; } .sdk-flow-index strong { font-size: 1rem; } }
 
-.sdk-flow-savings { margin: 24px 0; padding: 22px; border-radius: 10px; background: hsl(var(--navy)); color: white; }
-.sdk-flow-savings .sdk-flow-savings__label { color: hsl(var(--lime)); font-size: .7rem; font-weight: 700; letter-spacing: .07em; margin: 0 0 16px; }
+.sdk-flow-comparison { margin: 24px 0; overflow: hidden; border: 1px solid hsl(var(--card-border)); border-radius: 10px; }
+.sdk-flow-savings { padding: 22px; background: hsl(var(--card)); color: hsl(var(--foreground)); }
+.sdk-flow-savings .sdk-flow-savings__label { color: hsl(var(--primary)); font-size: .7rem; font-weight: 700; letter-spacing: .07em; margin: 0 0 16px; }
 .sdk-flow-savings__values { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .sdk-flow-savings__values div { display: flex; flex-direction: column; }
-.sdk-flow-savings__values strong { font-size: clamp(1.35rem, 2vw, 1.75rem); line-height: 1.2; }
-.sdk-flow-savings__values span { color: hsl(80 20% 87%); font-size: .75rem; font-weight: 700; letter-spacing: .04em; margin-bottom: 6px; }
-.sdk-flow-savings .sdk-flow-savings__note { color: hsl(80 20% 87%); font-size: .8rem; line-height: 1.6; margin: 18px 0 0; }
-.sdk-flow-savings__note a { color: hsl(var(--lime)); }
+.sdk-flow-savings__values strong { color: hsl(var(--heading)); font-size: 1.35rem; line-height: 1.2; }
+.sdk-flow-savings__values span { color: hsl(var(--muted-foreground)); font-size: .75rem; font-weight: 700; letter-spacing: .04em; margin-bottom: 6px; }
+.sdk-flow-savings .sdk-flow-savings__note { color: hsl(var(--foreground)); font-size: .8rem; line-height: 1.6; margin: 18px 0 0; }
+.sdk-flow-savings__note a { color: hsl(var(--primary)); }
 
 
 .sdk-flow-preview__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -3872,12 +3873,13 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 @media (max-width: 900px) { .sdk-flow-preview__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .sdk-flow-preview__grid { grid-template-columns: 1fr; } }
 
-.sdk-flow-license { padding: 20px; margin-bottom: 24px; border: 1px solid hsl(var(--card-border)); border-radius: 8px; background: hsl(var(--card)); }
-.sdk-flow-example__details .sdk-flow-license p { margin: 0 0 10px; font-size: .9rem; }
-.sdk-flow-example__details .sdk-flow-license p:last-child { margin-bottom: 0; }
+.sdk-flow-license { display: flex; flex-direction: column; padding: 22px; background: hsl(80 24% 91%); }
+.sdk-flow-license > span, .sdk-flow-license small { color: hsl(var(--muted-foreground)); font-size: .75rem; }
+.sdk-flow-license > strong { color: hsl(var(--heading)); font-size: 1.55rem; }
+.sdk-flow-example__heading .sdk-flow-license p { margin: 10px 0 0; font-size: .85rem; }
 
-.sdk-flow-savings .sdk-flow-savings__break-even { color: hsl(80 20% 87%); font-size: .83rem; margin: 18px 0 0; padding-top: 15px; border-top: 1px solid hsl(0 0% 100% / .24); }
-.sdk-flow-savings__break-even strong { color: white; display: block; margin-top: 4px; font-size: 1.05rem; }
+.sdk-flow-savings .sdk-flow-savings__break-even { color: hsl(var(--foreground)); font-size: .83rem; margin: 18px 0 0; padding-top: 15px; border-top: 1px solid hsl(var(--border)); }
+.sdk-flow-savings__break-even strong { color: hsl(var(--heading)); display: block; margin-top: 4px; font-size: 1.05rem; }
 
 .sdk-flow-card__money { display: flex; flex-direction: column; gap: 4px; margin: 0 24px; padding: 18px 0 24px; border-top: 1px solid hsl(var(--border)); }
 .sdk-flow-card__money b { color: hsl(var(--heading)); font-size: 1.45rem; line-height: 1.15; letter-spacing: -.02em; }
