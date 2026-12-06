@@ -3778,3 +3778,11 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-om-boundary li { margin-bottom: 10px; }
 .sdk-om-boundary p:last-child { margin-bottom: 0; }
 @media (max-width: 620px) { .sdk-om-boundary { grid-template-columns: 1fr; } .sdk-om-example { padding: 22px; } }
+
+.sdk-support { background: hsl(80 24% 91%); }
+.sdk-support__layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 70px; }
+.sdk-support__lead { max-width: 600px; font-size: 1.1rem; }
+.sdk-support__details { max-width: 620px; }
+.sdk-support__details p:first-child { margin-top: 0; }
+.sdk-support__details p:last-child { margin-bottom: 0; }
+@media (max-width: 700px) { .sdk-support__layout { grid-template-columns: 1fr; gap: 18px; } }
