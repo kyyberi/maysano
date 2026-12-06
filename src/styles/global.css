@@ -3868,3 +3868,13 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-savings__values span { color: hsl(80 20% 87%); font-size: .82rem; margin-top: 5px; }
 .sdk-flow-example__details .sdk-flow-savings__note { color: hsl(80 20% 87%); font-size: .8rem; line-height: 1.6; margin: 18px 0 0; }
 .sdk-flow-savings__note a { color: hsl(var(--lime)); }
+
+.sdk-flow-payback { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: end; margin-top: 20px; padding-top: 18px; border-top: 1px solid hsl(0 0% 100% / .25); }
+.sdk-flow-payback label, .sdk-flow-payback div { display: flex; flex-direction: column; gap: 6px; color: hsl(80 20% 87%); font-size: .8rem; }
+.sdk-flow-payback input { width: 100%; max-width: 180px; border: 1px solid hsl(0 0% 100% / .4); border-radius: 5px; padding: 8px 10px; font: inherit; font-size: 1rem; color: hsl(var(--navy)); background: white; }
+.sdk-flow-payback strong { color: white; font-size: 1.08rem; }
+.sdk-overview-payback { margin-top: 16px; padding: 20px 24px; background: hsl(var(--card)); border: 1px solid hsl(var(--card-border)); border-radius: 10px; }
+.sdk-overview-payback .eyebrow { margin-bottom: 8px; }
+.sdk-overview-payback strong { color: hsl(var(--heading)); font-size: 1.3rem; }
+.sdk-overview-payback p:last-child { margin: 8px 0 0; max-width: 1000px; font-size: .86rem; line-height: 1.6; }
+@media (max-width: 400px) { .sdk-flow-payback { grid-template-columns: 1fr; } }
