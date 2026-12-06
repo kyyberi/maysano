@@ -95,7 +95,7 @@ function FlowCard({ flow, href, showSummary = false }: { flow: typeof flows[numb
   const plugin = plugins.find(item => item.slug === flow.pluginSlug)!
   const hours = (flow.beforeHours - flow.afterHours) * exampleRunsPerYear
   const value = (hours * exampleHourlyRate).toLocaleString('en-US', { maximumFractionDigits: 0 })
-  return <a href={href}><div className="sdk-flow-card__offer"><span>{flow.tag}</span><strong>{flow.title}</strong>{showSummary && <p>{flow.summary}</p>}<div className="sdk-flow-summary"><small>ILLUSTRATIVE / YEAR</small><div><span>Time saved</span><b>{hours} hours</b></div><div><span>Plugin license / year</span><b>USD {plugin.annualPrice.toLocaleString('en-US')}</b></div></div></div><div className="sdk-flow-card__money"><span>Money saved / year*</span><b>USD {value}</b></div></a>
+  return <a href={href}><div className="sdk-flow-card__offer"><span>{flow.tag}</span><strong>{flow.title}</strong>{showSummary && <p>{flow.summary}</p>}<div className="sdk-flow-summary"><div><span>Plugin license / year</span><b>USD {plugin.annualPrice.toLocaleString('en-US')}</b></div></div></div><div className="sdk-flow-card__money"><small>ILLUSTRATIVE / YEAR</small><div className="sdk-flow-card__time"><span>Time saved</span><b>{hours} hours</b></div><span>Money saved / year*</span><b>USD {value}</b></div></a>
 }
 function FlowSavings({ beforeHours, afterHours, pluginSlug }: { beforeHours: number; afterHours: number; pluginSlug: string }) {
   const plugin = plugins.find(item => item.slug === pluginSlug)!

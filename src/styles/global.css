@@ -3879,7 +3879,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-preview__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .sdk-flow-card__offer { display: flex; flex: 1; flex-direction: column; gap: 12px; padding: 24px; background: hsl(80 24% 91%); }
 .sdk-flow-summary { width: 100%; margin-top: auto; padding-top: 16px; border-top: 1px solid hsl(var(--border)); }
-.sdk-flow-summary small { display: block; color: hsl(var(--muted-foreground)); font-size: .68rem; margin-bottom: 8px; }
+.sdk-flow-card__money small { color: hsl(var(--muted-foreground)); font-size: .68rem; }
 .sdk-flow-summary div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 8px; }
 .sdk-flow-preview__grid .sdk-flow-summary span, .sdk-flow-index .sdk-flow-summary span, .sdk-flow-card__money span { color: hsl(var(--foreground)); font-size: .78rem; font-weight: 500; letter-spacing: 0; }
 .sdk-flow-summary b { color: hsl(var(--heading)); font-size: .88rem; }
@@ -3911,3 +3911,6 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-card__savings span { color: hsl(var(--primary)); font-size: .75rem; font-weight: 700; }
 .sdk-card__savings strong { color: hsl(var(--heading)); font-size: clamp(1.8rem, 2.7vw, 2.3rem); line-height: 1.15; letter-spacing: -.03em; }
 .sdk-card__savings a { font-size: .8rem; font-weight: 700; }
+
+.sdk-flow-card__time { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 8px; margin: 4px 0 8px; }
+.sdk-flow-card__money .sdk-flow-card__time b { font-size: .88rem; letter-spacing: 0; }
