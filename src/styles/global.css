@@ -3706,7 +3706,8 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-card { background: hsl(var(--card)); border: 1px solid hsl(var(--card-border)); border-radius: 10px; padding: 26px; display: flex; flex-direction: column; min-height: 260px; }
 .sdk-card__top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 26px; }
 .sdk-status { display: inline-block; border-radius: 30px; background: hsl(80 36% 85%); color: hsl(145 35% 23%); font-size: .75rem; font-weight: 700; padding: 5px 11px; }
-.sdk-card__platform { font-size: .75rem; font-weight: 700; text-align: right; color: hsl(var(--muted-foreground)); }
+.sdk-card__platform { display: inline-flex; align-items: center; gap: 9px; font-size: .75rem; font-weight: 700; color: hsl(var(--muted-foreground)); }
+.sdk-card__platform img { width: 32px; height: 32px; object-fit: contain; }
 .sdk-card h3 { font-size: 1.35rem; margin-bottom: 10px; }
 .sdk-card h3 a { color: inherit; text-decoration: none; }
 .sdk-card p { margin: 0 0 28px; }
