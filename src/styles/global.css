@@ -3734,6 +3734,8 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-terms article { background: hsl(var(--background)); padding: 28px; }
 .sdk-terms span { display: block; color: hsl(var(--primary)); font-size: .76rem; font-weight: 700; letter-spacing: .06em; margin-bottom: 25px; }
 .sdk-terms p { margin-bottom: 0; }
+.sdk-terms .button, .sdk-terms .sdk-link { margin-top: 16px; }
+.sdk-terms .sdk-link { display: inline-block; }
 .sdk-detail { display: grid; grid-template-columns: minmax(0, 1fr) 370px; gap: 80px; align-items: start; }
 .sdk-detail > div { max-width: 720px; font-size: 1.08rem; }
 .sdk-detail h3 { margin-top: 38px; }
