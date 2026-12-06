@@ -3878,3 +3878,13 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-overview-payback strong { color: hsl(var(--heading)); font-size: 1.3rem; }
 .sdk-overview-payback p:last-child { margin: 8px 0 0; max-width: 1000px; font-size: .86rem; line-height: 1.6; }
 @media (max-width: 400px) { .sdk-flow-payback { grid-template-columns: 1fr; } }
+
+.sdk-flow-preview__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sdk-flow-summary { width: 100%; margin-top: auto; padding-top: 16px; border-top: 1px solid hsl(var(--border)); }
+.sdk-flow-summary small { display: block; color: hsl(var(--muted-foreground)); font-size: .68rem; margin-bottom: 8px; }
+.sdk-flow-summary div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 8px; }
+.sdk-flow-preview__grid .sdk-flow-summary span, .sdk-flow-index .sdk-flow-summary span { color: hsl(var(--foreground)); font-size: .78rem; font-weight: 500; letter-spacing: 0; }
+.sdk-flow-summary b { color: hsl(var(--heading)); font-size: .88rem; }
+.sdk-flow-summary-note { font-size: .85rem; margin: 16px 0 0; max-width: 800px; }
+@media (max-width: 900px) { .sdk-flow-preview__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .sdk-flow-preview__grid { grid-template-columns: 1fr; } }

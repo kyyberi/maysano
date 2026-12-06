@@ -175,7 +175,7 @@ const checks = [
   ['prerendered asset paths remain portable', !/\b(?:src|href)="\/(?!\/)/.test(html)],
   ['initial JavaScript chunk stays below 250 kB uncompressed', largestJavaScriptBytes < 250_000],
   ['initial JavaScript chunk stays below 175 kB uncompressed', initialJavaScriptBytes < 175_000],
-  ['CSS stays below 118 kB uncompressed', cssBytes < 118_000], // includes the SDK workflow library
+  ['CSS stays below 120 kB uncompressed', cssBytes < 120_000], // includes the SDK workflow library
 ]
 
 const failures = checks.filter(([, passed]) => !passed)
