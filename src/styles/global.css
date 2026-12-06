@@ -3892,3 +3892,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 
 .sdk-flow-summary .sdk-flow-summary__money { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 16px; padding-top: 14px; border-top: 1px solid hsl(var(--border)); }
 .sdk-flow-summary .sdk-flow-summary__money b { color: hsl(var(--heading)); font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.15; letter-spacing: -.02em; }
+
+.sdk-flow-method { margin-top: 20px; padding: 16px 20px; border: 1px solid hsl(var(--card-border)); border-radius: 8px; background: hsl(var(--card)); scroll-margin-top: 100px; }
+.sdk-flow-method summary { color: hsl(var(--heading)); font-weight: 700; cursor: pointer; }
+.sdk-flow-method p { font-size: .9rem; line-height: 1.6; margin: 14px 0 0; }
