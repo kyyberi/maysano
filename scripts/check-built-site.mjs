@@ -20,6 +20,14 @@ const [html, insights, architecture, kentaro, kentaroBackground, article, contra
 ])
 
 const imageTags = html.match(/<img\b[^>]*>/g) || []
+const sdkPageDirectory = new URL('../dist/sdk-plugins/', import.meta.url)
+const sdkPageNames = ['', ...(await readdir(sdkPageDirectory, { withFileTypes: true })).filter((entry) => entry.isDirectory()).map((entry) => entry.name)]
+const sdkImagesResolve = (await Promise.all(sdkPageNames.map(async (name) => {
+  const page = new URL(`${name ? `${name}/` : ''}index.html`, sdkPageDirectory)
+  const document = await readFile(page, 'utf8')
+  const sources = [...document.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map((match) => match[1]).filter((src) => !/^(?:https?:|data:)/.test(src))
+  return (await Promise.all(sources.map((src) => stat(new URL(src, page)).then((file) => file.isFile(), () => false)))).every(Boolean)
+}))).every(Boolean)
 const hashTargets = [...html.matchAll(/href="#([^"]+)"/g)].map((match) => match[1])
 const assetDirectory = new URL('../dist/assets/', import.meta.url)
 const assetNames = await readdir(assetDirectory)
@@ -171,6 +179,7 @@ const checks = [
   ['all built images are WebP', !/<img[^>]+src="[^"]+\.(?:png|jpe?g)\b/i.test(html)],
   ['all images have alt text', imageTags.every((tag) => /\balt="[^"]*"/.test(tag))],
   ['all images reserve dimensions', imageTags.every((tag) => /\bwidth="\d+"/.test(tag) && /\bheight="\d+"/.test(tag))],
+  ['SDK page image paths resolve', sdkImagesResolve],
   ['all internal section links resolve', hashTargets.every((id) => html.includes(`id="${id}"`))],
   ['prerendered asset paths remain portable', !/\b(?:src|href)="\/(?!\/)/.test(html)],
   ['initial JavaScript chunk stays below 250 kB uncompressed', largestJavaScriptBytes < 250_000],

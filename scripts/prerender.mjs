@@ -212,7 +212,7 @@ function withMetadata(html, page) {
 }
 
 function withRelativeAssets(html, assetPrefix) {
-  return html.replace(/\b(src|href|srcSet)="(?:\.\/|\/(?=assets\/))(?=(?:assets\/|logo\.webp))/g, `$1="${assetPrefix}`)
+  return html.replace(/\b(src|href|srcSet)="(?:\.\/|\/(?=assets\/))(?=(?:assets\/|logo\.webp|platform-logos\/|sdk-(?:fragmented-landscape|seamless-connections)-display\.webp))/g, `$1="${assetPrefix}`)
 }
 
 function withRoutePerformance(html, page) {
