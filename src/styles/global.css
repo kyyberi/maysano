@@ -3843,7 +3843,6 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-preview__grid p { color: hsl(var(--foreground)); margin: 0; }
 .sdk-flow-library__intro { max-width: 760px; margin-bottom: 28px; }
 .sdk-flow-index { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.sdk-flow-index a span:last-child { margin-top: auto; font-size: 1.1rem; }
 .sdk-flow-list { margin-top: 70px; }
 .sdk-flow-example { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 70px; padding: 55px 0; border-top: 1px solid hsl(var(--border)); scroll-margin-top: 95px; }
 .sdk-flow-example__heading h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
@@ -3890,3 +3889,6 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 
 .sdk-flow-savings .sdk-flow-savings__break-even { color: hsl(80 20% 87%); font-size: .83rem; margin: 18px 0 0; padding-top: 15px; border-top: 1px solid hsl(0 0% 100% / .24); }
 .sdk-flow-savings__break-even strong { color: white; display: block; margin-top: 4px; font-size: 1.05rem; }
+
+.sdk-flow-summary .sdk-flow-summary__money { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 16px; padding-top: 14px; border-top: 1px solid hsl(var(--border)); }
+.sdk-flow-summary .sdk-flow-summary__money b { color: hsl(var(--heading)); font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.15; letter-spacing: -.02em; }
