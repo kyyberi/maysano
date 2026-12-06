@@ -13,6 +13,9 @@ const dailyPriceLabel = (plugin: Plugin) => (plugin.annualPrice / 365).toFixed(2
 function PluginCard({ plugin }: { plugin: Plugin }) {
   return <article className="sdk-card"><div className="sdk-card__top"><span className="sdk-card__platform">{plugin.platform}</span></div><h3><a href={`${root}${plugin.slug}/`}>{plugin.name}</a></h3><p>{plugin.summary}</p><div className="sdk-card__bottom"><div><strong>{priceLabel(plugin)}</strong><span className="sdk-card__price-basis">per production installation</span></div><a href={`${root}${plugin.slug}/`}>Explore plugin <span aria-hidden="true">↗</span></a></div></article>
 }
+function HealthPluginCard() {
+  return <article className="sdk-card"><div className="sdk-card__top"><span className="sdk-card__platform">Healthcare interoperability</span><span className="sdk-status">Proposed</span></div><h3><a href={`${root}health-data-interoperability/`}>Health Data Interoperability</a></h3><p>Map, transform and validate health data against supported healthcare standards and profiles.</p><div className="sdk-card__bottom"><div><strong>Not implemented</strong><span className="sdk-card__price-basis">Pricing not established</span></div><a href={`${root}health-data-interoperability/`}>Explore proposal <span aria-hidden="true">↗</span></a></div></article>
+}
 function Terms() {
   return <div className="sdk-terms"><article><span>01 / LICENSE</span><h3>Annual licenses</h3><p>Starting at USD 1,499 per plugin per production installation. Development and testing installations supporting the licensed production installation are included.</p></article><article><span>02 / BUNDLE</span><h3>20% off two or more</h3><p>When purchasing two or more plugins, the discount applies to their combined annual license price.</p></article><article><span>03 / COMMERCIAL PILOT</span><h3>30 days · USD 500</h3><p>Includes an optional joint kickoff, two hours of engineer support and standard email support. The pilot fee is credited against the annual license if you proceed.</p></article><article><span>04 / ENTERPRISE</span><h3>Built around your needs</h3><p>Discuss agreements for multiple installations, subsidiaries or custom support with Maysano.</p></article></div>
 }
@@ -50,7 +53,7 @@ function Overview() {
     <Contact />
   </Shell>
 }
-function Shop() { return <Shell><Hero eyebrow="SDK PLUGINS / COLLECTION" title="Explore the plugin collection" description="Professional extensions for platform, metadata, semantics and delivery workflows. Prices are annual per production installation."><a className="sdk-hero__back" href={root}>← SDK Plugins overview</a></Hero><section className="sdk-section"><div className="container"><div className="sdk-section-head"><h2>Plugins</h2><span>{plugins.length} plugins</span></div><div className="sdk-grid">{plugins.map(plugin => <PluginCard key={plugin.slug} plugin={plugin} />)}</div></div></section><section className="sdk-section sdk-section--tint"><div className="container"><p className="eyebrow">LICENSING & SUPPORT</p><h2>Commercial terms</h2><Terms /><BundleExample /></div></section><Contact /></Shell> }
+function Shop() { return <Shell><Hero eyebrow="SDK PLUGINS / COLLECTION" title="Explore the plugin collection" description="Explore extensions for platform, metadata, semantics and delivery workflows, including proposed plugins. Listed prices are annual per production installation."><a className="sdk-hero__back" href={root}>← SDK Plugins overview</a></Hero><section className="sdk-section"><div className="container"><div className="sdk-section-head"><h2>Plugins</h2><span>{plugins.length + 1} plugins</span></div><div className="sdk-grid">{plugins.map(plugin => <PluginCard key={plugin.slug} plugin={plugin} />)}<HealthPluginCard /></div></div></section><section className="sdk-section sdk-section--tint"><div className="container"><p className="eyebrow">LICENSING & SUPPORT</p><h2>Commercial terms</h2><Terms /><BundleExample /></div></section><Contact /></Shell> }
 function GettingStarted() {
   return <Shell><Hero eyebrow="SDK PLUGINS / GETTING STARTED" title="From purchase to ready to use" description="A straightforward path from purchase to setup, with a target of roughly 5–10 minutes."><a className="sdk-hero__back" href={shop}>← Explore plugins</a></Hero>
     <section className="sdk-section"><div className="container sdk-setup"><div className="sdk-setup__intro"><p className="eyebrow">FOUR STEPS</p><h2>A simple path to your first workflow</h2><p>Follow the steps below to get your plugin ready. The 5–10 minute setup time is a target, not a measured guarantee.</p><p>Setup time will depend on your environment, platform access and prerequisites.</p></div><ol className="sdk-setup__steps">
@@ -83,6 +86,31 @@ function OpenMetadataDetail({ plugin }: { plugin: Plugin }) {
     <section className="sdk-section"><div className="container"><div className="sdk-section-head"><h2>Related plugins</h2><a className="sdk-link" href={shop}>View all plugins →</a></div><div className="sdk-grid">{related.map(item => <PluginCard key={item.slug} plugin={item} />)}</div></div></section><Contact />
   </Shell>
 }
+function HealthPluginDetail() {
+  return <Shell>
+    <Hero eyebrow="SDK PLUGINS / HEALTHCARE INTEROPERABILITY" title="Health Data Interoperability" description="Map, transform and validate health data against supported healthcare standards and profiles.">
+      <div className="sdk-hero__meta"><span className="sdk-status">Proposed · not implemented</span></div><div className="sdk-om-hero-actions"><a className="button" href={contact}>Discuss the proposal ↗</a><a href={shop}>← All plugins</a></div>
+    </Hero>
+    <section className="sdk-section"><div className="container sdk-detail sdk-om-detail"><div>
+      <p className="eyebrow">PROPOSED SDK PLUGIN</p><h2>Health data with explicit meaning and validation</h2>
+      <p>Health Data Interoperability is a proposed plugin for the Open Data Products SDK. It is intended to help developers map, transform and validate data from health applications, medical devices and other sources against selected, versioned healthcare profiles and terminologies.</p>
+      <p>It depends on the separate semantics plugin for general semantic capabilities and would add healthcare-specific profiles, terminology support, transformation rules and validation.</p>
+      <h3>Intended users</h3><p>Developers and integration teams working with health applications, medical devices, data products and electronic health record systems.</p>
+      <h3>Proposed capabilities</h3><ul>
+        <li>Read ODPS data product metadata and payload semantics through the semantics plugin.</li>
+        <li>Inspect source payloads and suggest mappings to a selected healthcare profile.</li>
+        <li>Support human review and versioning of mappings, including field meanings, codes, units and provenance.</li>
+        <li>Transform data using reviewed mapping rules.</li>
+        <li>Validate transformed data against supported profiles and terminology resources.</li>
+        <li>Produce machine-readable reports with results, evidence, limitations and unresolved issues.</li>
+        <li>Add support for applicable EHDS exchange specifications as the relevant requirements and implementations are identified.</li>
+      </ul>
+      <div className="sdk-om-example"><p className="eyebrow">INTENDED WORKFLOW</p><h3>From a source payload to a validation report</h3><p>A developer maps data from a health application or device to a selected FHIR profile. The proposed plugin applies reviewed transformation rules to sample data and produces a transformed payload and validation report. The report identifies profile and terminology versions, unresolved mappings, failures and checks not performed. This workflow is proposed and has not been implemented.</p></div>
+      <h3>Initial scope</h3><p>Implement one end-to-end example using a documented source payload, one named and versioned FHIR target profile, synthetic test data, a reviewed mapping, transformation execution and a reproducible validation report.</p>
+      <h3>Boundaries</h3><p>FHIR support alone does not establish EHDS conformity. A successful transformation or validation does not by itself establish clinical correctness, authorization to share data, suitability for clinical use or regulatory compliance.</p><p>EHR connectivity, consent handling, access control and operational logging require separately defined integration capabilities. Supported profiles and checks must be stated explicitly.</p>
+    </div><aside className="sdk-detail__aside"><p className="eyebrow">PROPOSAL STATUS</p><h3>Not implemented</h3><p>The package name, implementation, maintainers, release schedule and pricing have not been established.</p><h3>Dependencies</h3><ul><li>Open Data Products SDK.</li><li>The separate <a href={`${root}semantics/`}>semantics plugin</a>.</li><li>Healthcare validation libraries, terminology services and system connectors to be selected during implementation.</li></ul><a className="button" href={contact}>Discuss the proposal ↗</a></aside></div></section>
+  </Shell>
+}
 function Detail({ plugin }: { plugin: Plugin }) {
   const related = plugins.filter(item => plugin.related.includes(item.slug))
   if (plugin.slug === 'openmetadata') return <OpenMetadataDetail plugin={plugin} />
@@ -102,6 +130,7 @@ export function SdkPluginsPage({ pathname }: { pathname: string }) {
   if (path === '/sdk-plugins') return <Overview />
   if (path === '/sdk-plugins/shop') return <Shop />
   if (path === '/sdk-plugins/getting-started') return <GettingStarted />
+  if (path === '/sdk-plugins/health-data-interoperability') return <HealthPluginDetail />
   const plugin = plugins.find(item => path === `/sdk-plugins/${item.slug}`)
   return plugin ? <Detail plugin={plugin} /> : <Shell><Hero eyebrow="SDK PLUGINS" title="Plugin not found" description="Explore the plugin collection."><a className="button" href={shop}>View all plugins →</a></Hero></Shell>
 }

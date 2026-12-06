@@ -30,6 +30,7 @@ const pluginPages = [
   { slug: '', title: 'ODPS Data Product SDK Plugins', description: 'Explore professional plugins for the open-source ODPS Data Product SDK.' },
   { slug: 'shop', title: 'SDK Plugin Collection', description: 'Explore plugins for data platforms, catalogs, semantics and delivery workflows.' },
   { slug: 'getting-started', title: 'Getting Started with SDK Plugins', description: 'Explore the path from purchase to installing and using an SDK plugin.' },
+  { slug: 'health-data-interoperability', title: 'Health Data Interoperability', description: 'A proposed SDK plugin to map, transform and validate health data against healthcare profiles.' },
   ...plugins.map((plugin) => ({ slug: plugin.slug, title: plugin.name, description: plugin.summary })),
 ].map(({ slug, title, description }) => {
   const path = `/sdk-plugins/${slug ? `${slug}/` : ''}`
