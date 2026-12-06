@@ -7,7 +7,7 @@
   align-items: start;
 }
 .kentaro-public-feedback__intro { max-width: 350px; line-height: 1.6; }
-.kentaro-public-feedback__quote { margin: 0; padding: 8px 0 8px clamp(22px, 3vw, 38px); border-left: 3px solid hsl(var(--lime)); }
+.kentaro-public-feedback__quote { margin: 0; padding: 8px 0 8px clamp(22px, 3vw, 38px); }
 .kentaro-public-feedback__quote blockquote { margin: 0; color: hsl(var(--heading)); font-size: clamp(1.2rem, 1.8vw, 1.55rem); line-height: 1.5; }
 .kentaro-public-feedback__quote figcaption { display: grid; gap: 4px; margin-top: 24px; font-size: .9rem; }
 .kentaro-public-feedback__quote figcaption span { opacity: .7; }
@@ -17,7 +17,7 @@
 
 /* Kentaro background */
 
-.kentaro-background__callout{display:grid;gap:10px;margin:38px 0;padding:clamp(25px,4vw,42px);border-left:3px solid hsl(var(--lime));background:hsl(var(--navy-foreground) / .07)}.kentaro-background__callout strong{font-size:clamp(1.28rem,2vw,1.7rem)}.kentaro-background__source-links,.kentaro-background__actions{display:flex;flex-wrap:wrap;gap:15px 22px;margin-top:32px}.kentaro-background__definitions{margin:34px 0;padding:0;list-style:none}.kentaro-background__definitions>div{padding:16px 0;border-top:1px solid hsl(var(--border))}.kentaro-background__definitions dd{margin:4px 0 0}.kentaro-relationship{display:grid;grid-template-columns:1fr 1.1fr 1fr;margin:42px 0 0;border:1px solid hsl(var(--border));text-align:center}.kentaro-relationship__person,.kentaro-relationship__harness{display:grid;gap:8px;align-content:center;min-height:132px;padding:18px}.kentaro-relationship__harness{background:hsl(var(--navy));color:hsl(var(--lime))}.kentaro-relationship small{font-size:.68rem}.kentaro-relationship figcaption{grid-column:1/-1;padding:12px;border-top:1px solid hsl(var(--border));font-size:.77rem}.kentaro-background__reference-list{display:grid;gap:12px;max-width:720px;padding-left:22px;line-height:1.5}
+.kentaro-background__callout{display:grid;gap:10px;margin:38px 0;padding:clamp(25px,4vw,42px);background:hsl(var(--navy-foreground) / .07)}.kentaro-background__callout strong{font-size:clamp(1.28rem,2vw,1.7rem)}.kentaro-background__source-links,.kentaro-background__actions{display:flex;flex-wrap:wrap;gap:15px 22px;margin-top:32px}.kentaro-background__definitions{margin:34px 0;padding:0;list-style:none}.kentaro-background__definitions>div{padding:16px 0;border-top:1px solid hsl(var(--border))}.kentaro-background__definitions dd{margin:4px 0 0}.kentaro-relationship{display:grid;grid-template-columns:1fr 1.1fr 1fr;margin:42px 0 0;border:1px solid hsl(var(--border));text-align:center}.kentaro-relationship__person,.kentaro-relationship__harness{display:grid;gap:8px;align-content:center;min-height:132px;padding:18px}.kentaro-relationship__harness{background:hsl(var(--navy));color:hsl(var(--lime))}.kentaro-relationship small{font-size:.68rem}.kentaro-relationship figcaption{grid-column:1/-1;padding:12px;border-top:1px solid hsl(var(--border));font-size:.77rem}.kentaro-background__reference-list{display:grid;gap:12px;max-width:720px;padding-left:22px;line-height:1.5}
 
 .kentaro-hero {
   overflow: hidden;
