@@ -1270,8 +1270,7 @@ code, pre {
   padding: clamp(28px, 3vw, 40px);
 }
 
-.demo-number,
-.demo-upcoming-label {
+.demo-number {
   margin: 0;
   color: hsl(var(--primary));
   font-size: 0.65rem;
