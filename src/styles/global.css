@@ -3762,7 +3762,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-savings__intro strong { font-size: 1.15rem; }
 .sdk-savings__metric { display: flex; flex-direction: column; border-left: 1px solid hsl(0 0% 100% / .22); padding-left: 30px; }
 .sdk-savings__metric strong { font-size: clamp(1.5rem, 2.2vw, 2rem); line-height: 1.15; white-space: nowrap; }
-.sdk-savings__metric span { color: hsl(80 20% 87%); font-size: .85rem; margin-top: 6px; }
+.sdk-savings__metric span { color: hsl(80 20% 87%); font-size: .75rem; font-weight: 700; letter-spacing: .04em; margin-bottom: 6px; }
 .sdk-savings__note { max-width: 1050px; font-size: .84rem; line-height: 1.6; }
 @media (max-width: 700px) { .sdk-savings { grid-template-columns: 1fr 1fr; gap: 20px; padding: 22px; } .sdk-savings__intro { grid-column: 1 / -1; } .sdk-savings__metric { padding-left: 15px; } .sdk-savings__metric strong { font-size: 1.4rem; } }
 
@@ -3865,7 +3865,7 @@ html.js .reveal:not(.is-in) .rise { opacity: 0; transform: translateY(18px); }
 .sdk-flow-savings__values { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .sdk-flow-savings__values div { display: flex; flex-direction: column; }
 .sdk-flow-savings__values strong { font-size: clamp(1.35rem, 2vw, 1.75rem); line-height: 1.2; }
-.sdk-flow-savings__values span { color: hsl(80 20% 87%); font-size: .82rem; margin-top: 5px; }
+.sdk-flow-savings__values span { color: hsl(80 20% 87%); font-size: .75rem; font-weight: 700; letter-spacing: .04em; margin-bottom: 6px; }
 .sdk-flow-example__details .sdk-flow-savings__note { color: hsl(80 20% 87%); font-size: .8rem; line-height: 1.6; margin: 18px 0 0; }
 .sdk-flow-savings__note a { color: hsl(var(--lime)); }
 
