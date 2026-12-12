@@ -28,7 +28,7 @@ const plugins = JSON.parse(await readFile(new URL('../src/content/sdkPlugins.jso
 
 const pluginPages = [
   { slug: '', title: 'ODPS Data Product SDK Plugins', description: 'Explore professional plugins for the open-source ODPS Data Product SDK.' },
-  { slug: 'pilot', title: 'SDK Plugin Commercial Pilot', description: 'Explore the 30-day SDK plugin pilot, included support and licensing credit.' },
+  { slug: 'pilot', title: 'SDK Plugin Commercial Pilot', description: 'Explore the 7-day SDK plugin pilot, included support and licensing credit.' },
   { slug: 'flows', title: 'SDK Workflow Examples', description: 'Explore SDK workflow examples for handovers, contracts and catalog metadata.' },
   { slug: 'shop', title: 'SDK Plugin Collection', description: 'Explore plugins for data platforms, catalogs, semantics and delivery workflows.' },
   { slug: 'getting-started', title: 'Getting Started with SDK Plugins', description: 'Explore the path from purchase to installing and using an SDK plugin.' },
