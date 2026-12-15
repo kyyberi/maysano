@@ -15,13 +15,14 @@ const InsightRoutes = lazy(() => import('./components/InsightRoutes').then((modu
 const KentaroRoute = lazy(() => import('./components/Kentaro').then((module) => ({ default: module.KentaroPage })))
 const KentaroWhyRoute = lazy(() => import('./components/KentaroWhy').then((module) => ({ default: module.KentaroWhyPage })))
 const ArchitectureRoute = lazy(() => import('./components/ArchitecturePage').then((module) => ({ default: module.ArchitecturePage })))
+const BrandGuidelinesRoute = lazy(() => import('./components/BrandGuidelines').then((module) => ({ default: module.BrandGuidelinesPage })))
 const HomeRoute = lazy(() => import('./components/HomePage').then((module) => ({ default: module.HomePage })))
 
 type AppProps = {
   pathname?: string
 }
 
-export function AppContent({ pathname = '/', InsightRenderer, KentaroRenderer, KentaroWhyRenderer, ArchitectureRenderer, HomeRenderer, SdkPluginsRenderer }: AppProps & { InsightRenderer?: ComponentType<InsightRouteProps>; KentaroRenderer?: ComponentType<KentaroRouteProps>; KentaroWhyRenderer?: RouteComponent; ArchitectureRenderer?: RouteComponent; HomeRenderer?: RouteComponent; SdkPluginsRenderer?: ComponentType<InsightRouteProps> }) {
+export function AppContent({ pathname = '/', InsightRenderer, KentaroRenderer, KentaroWhyRenderer, ArchitectureRenderer, HomeRenderer, SdkPluginsRenderer, BrandGuidelinesRenderer }: AppProps & { InsightRenderer?: ComponentType<InsightRouteProps>; KentaroRenderer?: ComponentType<KentaroRouteProps>; KentaroWhyRenderer?: RouteComponent; ArchitectureRenderer?: RouteComponent; HomeRenderer?: RouteComponent; SdkPluginsRenderer?: ComponentType<InsightRouteProps>; BrandGuidelinesRenderer?: RouteComponent }) {
   const path = pathname.replace(/\/+$/, '') || '/'
 
   if (path === '/sdk-plugins' || path.startsWith('/sdk-plugins/')) {
@@ -46,6 +47,11 @@ export function AppContent({ pathname = '/', InsightRenderer, KentaroRenderer, K
   if (path === '/architecture') {
     if (ArchitectureRenderer) return <ArchitectureRenderer />
     return <Suspense fallback={null}><ArchitectureRoute /></Suspense>
+  }
+
+  if (path === '/brand') {
+    if (BrandGuidelinesRenderer) return <BrandGuidelinesRenderer />
+    return <Suspense fallback={null}><BrandGuidelinesRoute /></Suspense>
   }
 
   if (HomeRenderer) return <HomeRenderer />
