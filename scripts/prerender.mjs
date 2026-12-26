@@ -51,6 +51,16 @@ const pages = [
     assetPrefix: './',
   },
   {
+    pathname: '/brand/',
+    outputPath: `${outputDirectory}brand/index.html`,
+    title: 'Maysano Brand Guidelines | Logo, Colour, Type and Downloads',
+    description: 'How to present Maysano consistently: logo, colours, typography, icons, illustrations and voice, with the brand kit to download.',
+    canonical: 'https://maysano.com/brand/',
+    ogType: 'website',
+    routeStyle: 'brand',
+    assetPrefix: '../',
+  },
+  {
     pathname: '/insights/',
     outputPath: `${outputDirectory}insights/index.html`,
     title: 'Maysano Insights | Governed Data Product Portfolios',
@@ -243,7 +253,17 @@ function withRoutePerformance(html, page) {
   return withoutHomeHeroPreload.replace('</head>', `${preloadLinks}  </head>`)
 }
 
+// The brand page loads its own fonts and stylesheets from the brand kit in /brand/ (public/brand/).
+const brandHead = [
+  '    <link rel="preconnect" href="https://fonts.googleapis.com" />',
+  '    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />',
+  '    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&amp;family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;display=swap" />',
+  '    <link rel="stylesheet" href="./colours/maysano-colours.css" />',
+  '    <link rel="stylesheet" href="./brand-page.css" />',
+].join('\n')
+
 function withRouteStyles(html, page) {
+  if (page.routeStyle === 'brand') return html.replace('</head>', `${brandHead}\n  </head>`)
   if (page.routeStyle !== 'kentaro') return html
   if (!kentaroStyleAsset) throw new Error('Unable to find the Kentaro route stylesheet')
 

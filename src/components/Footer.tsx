@@ -20,6 +20,7 @@ const footerExplore = [
   ['Who Built Maysano', `${siteConfig.siteUrl}#creator`],
   ['Enterprise', `${siteConfig.siteUrl}#enterprise`],
   ['FAQ', `${siteConfig.siteUrl}#faq`],
+  ['Brand guidelines', `${siteConfig.siteUrl}brand/`],
 ]
 
 const connectedContext = [

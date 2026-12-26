@@ -1,0 +1,205 @@
+/* Maysano brand colours · Color 2.0 with Green1 2.0 · generated 2026-12-11 from the Maysano design system */
+/* Use the --mys-brand-* roles in pages; the ramps are there when you need a specific step. */
+
+:root {
+  /* Sage (primary) */
+  --mys-primary-25: #F9FAF8;
+  --mys-primary-50: #F4F4F2;
+  --mys-primary-100: #E8EAE4;
+  --mys-primary-200: #D2D5C9;
+  --mys-primary-300: #BBBFAE;
+  --mys-primary-400: #A5AA93;
+  --mys-primary-500: #8E9578;
+  --mys-primary-600: #727760;
+  --mys-primary-700: #555948;
+  --mys-primary-800: #393C30;
+  --mys-primary-900: #1C1E18;
+  --mys-primary-950: #0E0F0C;
+  /* Brown (chart-1) */
+  --mys-chart-1-25: #FAF9F7;
+  --mys-chart-1-50: #F6F2EF;
+  --mys-chart-1-100: #EDE5DF;
+  --mys-chart-1-200: #DBCCBF;
+  --mys-chart-1-300: #C9B2A0;
+  --mys-chart-1-400: #B79980;
+  --mys-chart-1-500: #A57F60;
+  --mys-chart-1-600: #84664D;
+  --mys-chart-1-700: #634C3A;
+  --mys-chart-1-800: #423326;
+  --mys-chart-1-900: #211913;
+  --mys-chart-1-950: #110D0A;
+  /* Grey (neutral) */
+  --mys-neutral-25: #FAFBFC;
+  --mys-neutral-50: #F6F8F9;
+  --mys-neutral-100: #EDF1F3;
+  --mys-neutral-200: #DBE3E7;
+  --mys-neutral-300: #C8D4DC;
+  --mys-neutral-400: #B6C6D0;
+  --mys-neutral-500: #A4B8C4;
+  --mys-neutral-600: #83939D;
+  --mys-neutral-700: #626E76;
+  --mys-neutral-800: #424A4E;
+  --mys-neutral-900: #212527;
+  --mys-neutral-950: #101214;
+  /* Green (success) */
+  --mys-success-25: #F8FAF9;
+  --mys-success-50: #F0F5F3;
+  --mys-success-100: #E2EAE7;
+  --mys-success-200: #C5D6CF;
+  --mys-success-300: #A8C1B7;
+  --mys-success-400: #8BAD9F;
+  --mys-success-500: #6E9887;
+  --mys-success-600: #587A6C;
+  --mys-success-700: #425B51;
+  --mys-success-800: #2C3D36;
+  --mys-success-900: #161E1B;
+  --mys-success-950: #0B0F0E;
+  /* Blue (info) */
+  --mys-info-25: #F6FCFD;
+  --mys-info-50: #ECF9FC;
+  --mys-info-100: #D9F2F8;
+  --mys-info-200: #B3E5F1;
+  --mys-info-300: #8ED9EB;
+  --mys-info-400: #68CCE4;
+  --mys-info-500: #42BFDD;
+  --mys-info-600: #3599B1;
+  --mys-info-700: #287385;
+  --mys-info-800: #1A4C58;
+  --mys-info-900: #0D262C;
+  --mys-info-950: #071316;
+  /* Orange (warning) */
+  --mys-warning-25: #FEF9F7;
+  --mys-warning-50: #FEF3EF;
+  --mys-warning-100: #FDE6DF;
+  --mys-warning-200: #FBCEBF;
+  --mys-warning-300: #F8B59F;
+  --mys-warning-400: #F69D7F;
+  --mys-warning-500: #F4845F;
+  --mys-warning-600: #C36A4C;
+  --mys-warning-700: #924F39;
+  --mys-warning-800: #623526;
+  --mys-warning-900: #311A13;
+  --mys-warning-950: #180D0A;
+  /* Pink (danger) */
+  --mys-danger-25: #FCF7F9;
+  --mys-danger-50: #FAF0F2;
+  --mys-danger-100: #F4E0E6;
+  --mys-danger-200: #EAC2CC;
+  --mys-danger-300: #DFA3B3;
+  --mys-danger-400: #D58599;
+  --mys-danger-500: #CA6680;
+  --mys-danger-600: #A25266;
+  --mys-danger-700: #793D4D;
+  --mys-danger-800: #512933;
+  --mys-danger-900: #28141A;
+  --mys-danger-950: #140A0D;
+  /* Purple (chart-2) */
+  --mys-chart-2-25: #F8F7FA;
+  --mys-chart-2-50: #F1EFF6;
+  --mys-chart-2-100: #E3DFED;
+  --mys-chart-2-200: #C7C0DA;
+  --mys-chart-2-300: #AAA0C8;
+  --mys-chart-2-400: #8E81B5;
+  --mys-chart-2-500: #7261A3;
+  --mys-chart-2-600: #5B4E82;
+  --mys-chart-2-700: #443A62;
+  --mys-chart-2-800: #2E2741;
+  --mys-chart-2-900: #171321;
+  --mys-chart-2-950: #0B0A10;
+  /* Ocean blue (chart-3) */
+  --mys-chart-3-25: #F4F8FA;
+  --mys-chart-3-50: #E9F2F6;
+  --mys-chart-3-100: #D3E5EC;
+  --mys-chart-3-200: #A7CAD9;
+  --mys-chart-3-300: #7CB0C6;
+  --mys-chart-3-400: #5095B3;
+  --mys-chart-3-500: #247BA0;
+  --mys-chart-3-600: #1D6280;
+  --mys-chart-3-700: #164A60;
+  --mys-chart-3-800: #0E3140;
+  --mys-chart-3-900: #071920;
+  --mys-chart-3-950: #040C10;
+  --mys-white: #FFFFFF;
+  --mys-black: #000000;
+
+  /* Brand roles · light (default) */
+  --mys-brand-page: var(--mys-neutral-50); /* Page background (Mist) */
+  --mys-brand-surface: #FFFFFF; /* Cards and surfaces */
+  --mys-brand-warm: var(--mys-chart-1-100); /* Warm bands (Warm sand) */
+  --mys-brand-fill: var(--mys-primary-500); /* Brand fill (Sage) */
+  --mys-brand-sage-text: var(--mys-primary-700); /* Sage as text (Deep sage) */
+  --mys-brand-heading: var(--mys-neutral-900); /* Headings (Ink) */
+  --mys-brand-text: var(--mys-neutral-900); /* Body text (Ink) */
+  --mys-brand-text-muted: var(--mys-neutral-700); /* Secondary text (Slate) */
+  --mys-brand-on-brand: var(--mys-neutral-950); /* Text on sage */
+  --mys-brand-on-warm: var(--mys-neutral-800); /* Text on warm bands */
+  --mys-brand-line: var(--mys-neutral-200); /* Hairlines */
+  --mys-brand-line-strong: var(--mys-neutral-300); /* Gridlines, dividers */
+  --mys-brand-accent: var(--mys-success-500); /* Small accent */
+  --mys-brand-chart-1: var(--mys-chart-1-500); /* Chart series 1 */
+  --mys-brand-chart-2: var(--mys-chart-2-500); /* Chart series 2 */
+  --mys-brand-chart-3: var(--mys-chart-3-500); /* Chart series 3 */
+  --mys-brand-chart-other: var(--mys-neutral-600); /* Charts: "Other" group (three series at most) */
+
+  /* Typography */
+  --mys-font-sans: 'Sansation', Arial, sans-serif;
+  --mys-font-mono: 'Courier Prime', 'Courier New', monospace;
+  --mys-text-h1-size: 60px; --mys-text-h1-line: 72px;
+  --mys-text-h2-size: 48px; --mys-text-h2-line: 60px;
+  --mys-text-h3-size: 40px; --mys-text-h3-line: 48px;
+  --mys-text-h4-size: 32px; --mys-text-h4-line: 40px;
+  --mys-text-h5-size: 24px; --mys-text-h5-line: 28px;
+  --mys-text-h6-size: 20px; --mys-text-h6-line: 24px;
+  --mys-text-body-lg-size: 20px; --mys-text-body-lg-line: 24px;
+  --mys-text-body-size: 16px; --mys-text-body-line: 20px;
+  --mys-text-small-size: 12px; --mys-text-small-line: 16px;
+
+  /* Radius */
+  --mys-radius-sm: 4px;
+  --mys-radius-md: 16px;
+  --mys-radius-lg: 24px;
+  --mys-radius-round: 64px;
+}
+
+/* Brand roles · dark. Add data-theme="dark" to <html>, or rely on the visitor's setting below. */
+[data-theme="dark"] {
+  --mys-brand-page: var(--mys-neutral-900);
+  --mys-brand-surface: var(--mys-neutral-800);
+  --mys-brand-warm: var(--mys-chart-1-900);
+  --mys-brand-fill: var(--mys-primary-500);
+  --mys-brand-sage-text: var(--mys-primary-300);
+  --mys-brand-heading: var(--mys-primary-400);
+  --mys-brand-text: var(--mys-neutral-50);
+  --mys-brand-text-muted: var(--mys-neutral-400);
+  --mys-brand-on-brand: var(--mys-neutral-950);
+  --mys-brand-on-warm: var(--mys-neutral-300);
+  --mys-brand-line: var(--mys-neutral-800);
+  --mys-brand-line-strong: var(--mys-neutral-600);
+  --mys-brand-accent: var(--mys-success-500);
+  --mys-brand-chart-1: var(--mys-chart-1-400);
+  --mys-brand-chart-2: var(--mys-chart-2-400);
+  --mys-brand-chart-3: var(--mys-chart-3-400);
+  --mys-brand-chart-other: var(--mys-neutral-500);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --mys-brand-page: var(--mys-neutral-900);
+    --mys-brand-surface: var(--mys-neutral-800);
+    --mys-brand-warm: var(--mys-chart-1-900);
+    --mys-brand-fill: var(--mys-primary-500);
+    --mys-brand-sage-text: var(--mys-primary-300);
+    --mys-brand-heading: var(--mys-primary-400);
+    --mys-brand-text: var(--mys-neutral-50);
+    --mys-brand-text-muted: var(--mys-neutral-400);
+    --mys-brand-on-brand: var(--mys-neutral-950);
+    --mys-brand-on-warm: var(--mys-neutral-300);
+    --mys-brand-line: var(--mys-neutral-800);
+    --mys-brand-line-strong: var(--mys-neutral-600);
+    --mys-brand-accent: var(--mys-success-500);
+    --mys-brand-chart-1: var(--mys-chart-1-400);
+    --mys-brand-chart-2: var(--mys-chart-2-400);
+    --mys-brand-chart-3: var(--mys-chart-3-400);
+    --mys-brand-chart-other: var(--mys-neutral-500);
+  }
+}

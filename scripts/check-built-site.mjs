@@ -72,6 +72,13 @@ const hasKentaroSocialMetadata = (document) => document.includes(`<meta property
   && document.includes(`<meta name="twitter:image" content="${kentaroSocialImageUrl}" />`)
   && document.includes(`<meta name="twitter:image:alt" content="${kentaroSocialImageAlt}" />`)
 
+const brandPage = new URL('../dist/brand/index.html', import.meta.url)
+const brand = await readFile(brandPage, 'utf8')
+const brandLocalUrls = [...brand.matchAll(/\b(?:src|href|srcSet)="([^"#]+)"/g)].map((match) => match[1].replace(/&amp;/g, '&')).filter((url) => !/^(?:https?:|mailto:|data:)/.test(url))
+const brandFilesResolve = (await Promise.all(brandLocalUrls.map((url) => stat(new URL(url, brandPage)).then((file) => file.isFile(), () => false)))).every(Boolean)
+const brandHashTargets = [...brand.matchAll(/href="#([^"]+)"/g)].map((match) => match[1])
+const brandKitZip = await stat(new URL('../dist/brand/Maysano-brand-kit.zip', import.meta.url)).catch(() => null)
+
 const checks = [
   ['prerendered H1', (html.match(/<h1[\s>]/g) || []).length === 1],
   ['prerendered main content', html.includes('Connect data') && html.includes('Questions enterprise teams ask first')],
@@ -182,6 +189,17 @@ const checks = [
   ['SDK page image paths resolve', sdkImagesResolve],
   ['all internal section links resolve', hashTargets.every((id) => html.includes(`id="${id}"`))],
   ['prerendered asset paths remain portable', !/\b(?:src|href)="\/(?!\/)/.test(html)],
+  ['brand page has one H1', (brand.match(/<h1[\s>]/g) || []).length === 1],
+  ['brand page canonical URL', brand.includes('<link rel="canonical" href="https://maysano.com/brand/"')],
+  ['brand page loads the kit colours and its stylesheet', brand.includes('href="./colours/maysano-colours.css"') && brand.includes('href="./brand-page.css"')],
+  ['brand page has all twelve sections', ['top', 'about-maysano', 'logo', 'colour', 'typography', 'iconography', 'illustrations', 'voice-and-tone', 'layout-and-templates', 'downloads', 'licences-and-credits', 'contact'].every((id) => brand.includes(`id="${id}"`))],
+  ['brand page section links resolve', brandHashTargets.every((id) => brand.includes(`id="${id}"`))],
+  ['brand page files and downloads resolve', brandLocalUrls.length > 50 && brandFilesResolve],
+  ['brand kit ZIP is published', Boolean(brandKitZip?.isFile())],
+  ['brand page shows no editor notes', !/\[(?:TO WRITE|CONFIRM)\]|EDITOR NOTES/.test(brand)],
+  ['brand page contact', brand.includes('Nazia Hasan') && brand.includes('mailto:nazia@datamaestroacademy.com')],
+  ['footer links to the brand guidelines', html.includes('href="https://maysano.com/brand/">Brand guidelines</a>')],
+  ['canonical brand page in sitemap', sitemap.includes('<loc>https://maysano.com/brand/</loc>')],
   ['initial JavaScript chunk stays below 250 kB uncompressed', largestJavaScriptBytes < 250_000],
   ['initial JavaScript chunk stays below 175 kB uncompressed', initialJavaScriptBytes < 175_000],
   ['CSS stays below 121 kB uncompressed', cssBytes < 121_000], // includes the SDK workflow library
