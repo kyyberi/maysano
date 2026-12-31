@@ -79,7 +79,11 @@ const brandFilesResolve = (await Promise.all(brandLocalUrls.map((url) => stat(ne
 const brandHashTargets = [...brand.matchAll(/href="#([^"]+)"/g)].map((match) => match[1])
 const brandKitZip = await stat(new URL('../dist/brand/Maysano-brand-kit.zip', import.meta.url)).catch(() => null)
 
+const shopEntry = await readFile(new URL('../dist/shop/index.html', import.meta.url), 'utf8')
 const checks = [
+  ['Shop uses the shared navigation and footer', shopEntry.includes('id="primary-navigation"') && shopEntry.includes('class="site-footer"')],
+  ['Shop shows the catalog photo in the hero and the directory screenshot in the pilot', /shop-hero[^]*?sdk-plugins-agent-skills\.webp[^]*?id="pilot"[^]*?<img[^>]+datacompy-skills-directory\.png/.test(shopEntry)],
+
   ['prerendered H1', (html.match(/<h1[\s>]/g) || []).length === 1],
   ['prerendered main content', html.includes('Connect data') && html.includes('Questions enterprise teams ask first')],
   ['canonical URL', html.includes('<link rel="canonical" href="https://maysano.com/"')],
