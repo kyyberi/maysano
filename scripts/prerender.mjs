@@ -42,6 +42,19 @@ const pluginPages = [
 const pages = [
   ...pluginPages,
   {
+    pathname: '/shop/',
+    outputPath: `${outputDirectory}shop/index.html`,
+    title: 'Maysano Shop | A marketplace for skills and SDK plugins',
+    description: 'Maysano Shop is opening to independent developers and vendors with agent skills and SDK plugins. Bring an open-source project or a commercial offering.',
+    canonical: 'https://maysano.com/shop/',
+    ogImage: 'https://maysano.com/shop/sdk-plugins-agent-skills.webp',
+    ogImageAlt: 'SDK Plugins and Agent Skills catalog cases',
+    ogImageType: 'image/webp',
+    ogType: 'website',
+    routeStyle: 'shop',
+    assetPrefix: '../',
+  },
+  {
     pathname: '/',
     outputPath,
     title: 'Maysano | Connect Data Products to Business Strategy',
@@ -263,6 +276,9 @@ const brandHead = [
 ].join('\n')
 
 function withRouteStyles(html, page) {
+  if (page.routeStyle === 'shop') {
+    return html.replace('</head>', '<link rel="stylesheet" href="./entry.css" />\n  </head>')
+  }
   if (page.routeStyle === 'brand') return html.replace('</head>', `${brandHead}\n  </head>`)
   if (page.routeStyle !== 'kentaro') return html
   if (!kentaroStyleAsset) throw new Error('Unable to find the Kentaro route stylesheet')
