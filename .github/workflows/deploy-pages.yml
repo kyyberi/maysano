@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
 
 permissions:
   contents: read
@@ -12,10 +14,24 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  shop:
+    runs-on: ubuntu-latest
+    outputs:
+      live: ${{ steps.launch.outputs.live }}
+      changed: ${{ steps.launch.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - id: launch
+        run: node scripts/shop-launch.mjs check
   build:
+    needs: shop
+    if: github.event_name != 'schedule' || needs.shop.outputs.changed == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -39,6 +55,9 @@ jobs:
           echo "CSS_ASSET_VERSION=$css_version" >> "$GITHUB_ENV"
       - name: Build
         run: npm run build
+      - name: Activate the Shop redirect
+        if: needs.shop.outputs.live == 'true'
+        run: node scripts/shop-launch.mjs redirect
       - name: Configure Pages
         uses: actions/configure-pages@v6
       - name: Upload artifact
